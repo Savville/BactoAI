@@ -21,7 +21,7 @@ export const posts: Post[] = [
   },
   {
     slug: "validating-meropenem-model",
-    title: "How we validated our Meropenem model to 0.952 ROC-AUC",
+    title: "How we validated our Meropenem model to 0.942 ROC-AUC",
     excerpt:
       "A behind-the-scenes look at the training set, holdout strategy, and confidence-calibration work that produced BactoAI's flagship prediction model.",
     category: "Research",

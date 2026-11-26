@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-11-07",
+  "method": {
+    "sensitivity_specificity_ppv_npv": "Wilson score interval, 95%",
+    "auc": "Hanley & McNeil (1982) delta-method approximation, 95%"
+  },
+  "source": "validation_results/test_predictions_{drug}_*.csv (recomputed 2026-11-07)",
+  "drugs": {
+    "meropenem": {
+      "n": 124,
+      "auc": 0.942063,
+      "auc_ci": [0.900941, 0.983186],
+      "sensitivity": 0.914286,
+      "sensitivity_ci": [0.8253, 0.9601],
+      "specificity": 0.87037,
+      "specificity_ci": [0.7558, 0.9358],
+      "ppv": 0.901408,
+      "ppv_ci": [0.8102, 0.9514],
+      "npv": 0.886792,
+      "npv_ci": [0.7742, 0.9471],
+      "vme_rate": 0.085714,
+      "me_rate": 0.12963
+    },
+    "ciprofloxacin": {
+      "n": 143,
+      "auc": 0.877299,
+      "auc_ci": [0.81887, 0.935729],
+      "sensitivity": 0.8,
+      "sensitivity_ci": [0.6918, 0.877],
+      "specificity": 0.835616,
+      "specificity_ci": [0.7343, 0.9034],
+      "ppv": 0.823529,
+      "ppv_ci": [0.7164, 0.8961],
+      "npv": 0.813333,
+      "npv_ci": [0.7107, 0.8854],
+      "vme_rate": 0.2,
+      "me_rate": 0.164384
+    },
+    "cefotaxime": {
+      "n": 145,
+      "auc": 0.872288,
+      "auc_ci": [0.81315, 0.931426],
+      "sensitivity": 0.830986,
+      "sensitivity_ci": [0.7274, 0.9006],
+      "specificity": 0.743243,
+      "specificity_ci": [0.6335, 0.829],
+      "ppv": 0.75641,
+      "ppv_ci": [0.6506, 0.8381],
+      "npv": 0.820896,
+      "npv_ci": [0.7125, 0.8945],
+      "vme_rate": 0.169014,
+      "me_rate": 0.256757
+    }
+  },
+  "supersedes": [
+    "validation_results/q24_ci_20261030_012112.json",
+    "validation_results/q24_ci_20261030_021942.json",
+    "validation_results/q24_ci_20261030_022022.json",
+    "validation_results/q24_ci_20261030_070713.json"
+  ],
+  "note": "The q24_* files were computed from the leaky threshold_audit split and must not be used. These CIs come from the regenerated CSVs."
+}

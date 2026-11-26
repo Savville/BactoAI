@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "How accurate are predictions?",
-    a: "Performance varies by antibiotic and organism. Our Meropenem model reports 0.952 ROC-AUC on internal validation. Prospective clinical validation is ongoing and results are published transparently.",
+    a: "Performance varies by antibiotic and organism. Our Meropenem model reports 0.942 ROC-AUC on the internal 25% holdout. Prospective clinical validation is ongoing and results are published transparently.",
   },
   {
     q: "How is patient data protected?",

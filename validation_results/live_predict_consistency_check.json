@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-11-08",
+  "method": "bactoai.models.prediction.predict_single_antibiotic() run on the first 10 rows of each regenerated test CSV, compared with the CSV values.",
+  "versions": {
+    "scikit_learn_runtime": "1.8.0",
+    "xgboost_runtime": "3.2.0",
+    "numpy_runtime": "2.4.2",
+    "joblib_runtime": "1.5.3",
+    "lightgbm_runtime": "4.7.0",
+    "training_pins": {
+      "scikit_learn": "1.7.2",
+      "xgboost": "3.2.0",
+      "numpy": "2.4.2",
+      "joblib": "1.5.3",
+      "lightgbm": ">=4.0.0"
+    }
+  },
+  "per_drug": {
+    "meropenem": {
+      "n_checked": 10,
+      "max_abs_probability_diff": 4.70438511340765e-07,
+      "max_abs_threshold_diff": 4.809008065098652e-07,
+      "label_mismatches": 0,
+      "confidence_mismatches": 0,
+      "all_match": true,
+      "examples": [
+        {
+          "asm_acc": "GCA_021712895.1",
+          "csv_probability": 0.864012,
+          "live_probability": 0.864012420234857,
+          "abs_diff": 4.2023485702369356e-07,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_051549655.1",
+          "csv_probability": 0.319233,
+          "live_probability": 0.3192328389570661,
+          "abs_diff": 1.6104293387719792e-07,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_012992405.1",
+          "csv_probability": 0.096747,
+          "live_probability": 0.09674659848316562,
+          "abs_diff": 4.015168343779463e-07,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_002184565.1",
+          "csv_probability": 0.92115,
+          "live_probability": 0.9211499088008954,
+          "abs_diff": 9.119910460153591e-08,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_008476325.1",
+          "csv_probability": 0.093858,
+          "live_probability": 0.09385847043851134,
+          "abs_diff": 4.70438511340765e-07,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        }
+      ]
+    },
+    "ciprofloxacin": {
+      "n_checked": 10,
+      "max_abs_probability_diff": 4.3454298843947914e-07,
+      "max_abs_threshold_diff": 4.240864178717274e-07,
+      "label_mismatches": 0,
+      "confidence_mismatches": 0,
+      "all_match": true,
+      "examples": [
+        {
+          "asm_acc": "GCA_046010795.1",
+          "csv_probability": 0.122797,
+          "live_probability": 0.12279728355755246,
+          "abs_diff": 2.835575524523515e-07,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_032332195.2",
+          "csv_probability": 0.855196,
+          "live_probability": 0.8551963004365584,
+          "abs_diff": 3.004365584091673e-07,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_008470725.1",
+          "csv_probability": 0.112542,
+          "live_probability": 0.11254197256116331,
+          "abs_diff": 2.743883668887559e-08,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_023867625.1",
+          "csv_probability": 0.329632,
+          "live_probability": 0.32963199827198286,
+          "abs_diff": 1.7280171182854076e-09,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_012773715.1",
+          "csv_probability": 0.863394,
+          "live_probability": 0.863393596354976,
+          "abs_diff": 4.0364502396084134e-07,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        }
+      ]
+    },
+    "cefotaxime": {
+      "n_checked": 10,
+      "max_abs_probability_diff": 4.419374092234918e-07,
+      "max_abs_threshold_diff": 7.228516671897722e-07,
+      "label_mismatches": 0,
+      "confidence_mismatches": 0,
+      "all_match": true,
+      "examples": [
+        {
+          "asm_acc": "GCA_015671505.1",
+          "csv_probability": 0.472626,
+          "live_probability": 0.4726263446145925,
+          "abs_diff": 3.446145925289912e-07,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_016528365.2",
+          "csv_probability": 0.890722,
+          "live_probability": 0.8907224419374092,
+          "abs_diff": 4.419374092234918e-07,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_015676195.1",
+          "csv_probability": 0.835531,
+          "live_probability": 0.8355306316510112,
+          "abs_diff": 3.6834898886617395e-07,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_000566965.1",
+          "csv_probability": 0.345493,
+          "live_probability": 0.3454930354210658,
+          "abs_diff": 3.5421065802676566e-08,
+          "csv_live_label": "SUSCEPTIBLE",
+          "live_label": "SUSCEPTIBLE",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        },
+        {
+          "asm_acc": "GCA_004322955.1",
+          "csv_probability": 0.845673,
+          "live_probability": 0.8456730607874142,
+          "abs_diff": 6.078741421333689e-08,
+          "csv_live_label": "RESISTANT",
+          "live_label": "RESISTANT",
+          "csv_confidence": "HIGH",
+          "live_confidence": "HIGH"
+        }
+      ]
+    }
+  },
+  "ALL_DRUGS_MATCH": true
+}

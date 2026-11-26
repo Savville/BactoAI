@@ -388,6 +388,8 @@ These are the standard resistance determinants recognized by NCBI AMRFinderPlus,
 
 No independent external validation has been completed. The BV-BRC 500-row benchmark CSV reproduces AUC 0.9333 and the stored 0.20 operating point (TP=207, TN=238, FP=12, FN=43). It is an in-corpus result, not independent validation; the rationale for choosing 0.20 is undocumented. The 0.7793 combined-model AUC is withdrawn because its 1,000-row prediction output is unavailable for independent recomputation.
 
+> **BV-BRC data-overlap confirmation (checked 2026-11-26):** The 500 validation rows were sampled from `BVBRC_genome_amr.csv` using `np.random.default_rng(42)`. All 461 unique genome IDs in the validation CSV (`genome_id` column) are present in the 3,419-row training corpus (`data/metadata_bvbrc_cefotaxime.csv`, `target_acc` column) — 461/461 overlap, confirmed by exact string matching. The cohort is therefore an in-corpus benchmark, not an independent external validation. True external validation will be conducted prospectively at NPHL using freshly sequenced, blinded clinical isolates.
+
 For the remaining drugs and for a truly independent test, the following datasets from Section 3.2 are planned:
 1. Liverpool *E. coli* WGS-AST dataset (762 isolates, 2025)
 2. Moradigaravand et al. (2018) *E. coli* collection (~1,900 UK bloodstream isolates)

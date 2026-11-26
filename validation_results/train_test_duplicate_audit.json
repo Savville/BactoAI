@@ -1,0 +1,733 @@
+{
+  "drugs": {
+    "meropenem": {
+      "metadata_rows": 600,
+      "usable": 493,
+      "train_n": 369,
+      "test_n": 124,
+      "exact_accession_overlap": [],
+      "base_accession_overlap": [],
+      "unusable_count": 107,
+      "unusable_accessions": [
+        "GCA_001706735.2",
+        "GCA_001720705.1",
+        "GCA_001875125.1",
+        "GCA_001875205.1",
+        "GCA_002055765.1",
+        "GCA_002136605.1",
+        "GCA_002137345.1",
+        "GCA_002138035.1",
+        "GCA_002144725.1",
+        "GCA_002148725.1",
+        "GCA_002197225.1",
+        "GCA_003073795.1",
+        "GCA_003324405.1",
+        "GCA_003774485.1",
+        "GCA_003775545.1",
+        "GCA_003783045.1",
+        "GCA_003951195.1",
+        "GCA_003952055.1",
+        "GCA_003968135.1",
+        "GCA_003968295.1",
+        "GCA_003969225.1",
+        "GCA_003969565.1",
+        "GCA_003969655.1",
+        "GCA_003977895.1",
+        "GCA_005545345.1",
+        "GCA_005545455.1",
+        "GCA_005689115.1",
+        "GCA_005836365.1",
+        "GCA_005912605.1",
+        "GCA_006338625.1",
+        "GCA_006341635.1",
+        "GCA_006532935.1",
+        "GCA_008174325.1",
+        "GCA_008407605.1",
+        "GCA_008408025.1",
+        "GCA_008470965.1",
+        "GCA_008475145.1",
+        "GCA_008517125.1",
+        "GCA_008517365.1",
+        "GCA_008522905.1",
+        "GCA_008748795.1",
+        "GCA_008761135.1",
+        "GCA_009525255.1",
+        "GCA_010383755.1",
+        "GCA_010561405.1",
+        "GCA_010930135.1",
+        "GCA_010939295.1",
+        "GCA_012073065.1",
+        "GCA_012074285.1",
+        "GCA_012449905.1",
+        "GCA_012598925.1",
+        "GCA_012600565.1",
+        "GCA_012600685.1",
+        "GCA_012614925.1",
+        "GCA_012614945.1",
+        "GCA_012619685.1",
+        "GCA_012714365.1",
+        "GCA_012855175.1",
+        "GCA_012995205.1",
+        "GCA_014576855.1",
+        "GCA_016523775.2",
+        "GCA_017252635.1",
+        "GCA_018340715.1",
+        "GCA_019598325.1",
+        "GCA_019903585.1",
+        "GCA_020096095.1",
+        "GCA_022490545.1",
+        "GCA_022967555.1",
+        "GCA_023857085.1",
+        "GCA_023865635.1",
+        "GCA_023869235.1",
+        "GCA_023869325.1",
+        "GCA_023871825.1",
+        "GCA_023871855.1",
+        "GCA_023879225.1",
+        "GCA_023880765.1",
+        "GCA_023880785.1",
+        "GCA_023881735.1",
+        "GCA_023895395.1",
+        "GCA_024165985.1",
+        "GCA_024706725.1",
+        "GCA_024715015.1",
+        "GCA_024734815.1",
+        "GCA_025580725.2",
+        "GCA_025783095.2",
+        "GCA_025785585.2",
+        "GCA_025789215.2",
+        "GCA_025827125.1",
+        "GCA_025829755.1",
+        "GCA_025830615.1",
+        "GCA_025831295.1",
+        "GCA_025832855.1",
+        "GCA_025833775.1",
+        "GCA_026945345.1",
+        "GCA_029635965.2",
+        "GCA_032122855.2",
+        "GCA_032182185.2",
+        "GCA_032330055.2",
+        "GCA_032335175.2",
+        "GCA_032338595.2",
+        "GCA_046010255.1",
+        "GCA_046023915.1",
+        "GCA_046370585.1",
+        "GCA_048587305.1",
+        "GCA_048758935.1",
+        "GCA_053676895.1",
+        "GCA_054470995.1"
+      ],
+      "identical_content_groups": [],
+      "identical_content_across_split": []
+    },
+    "ciprofloxacin": {
+      "metadata_rows": 600,
+      "usable": 572,
+      "train_n": 429,
+      "test_n": 143,
+      "exact_accession_overlap": [],
+      "base_accession_overlap": [],
+      "unusable_count": 28,
+      "unusable_accessions": [
+        "GCA_001243515.1",
+        "GCA_001272465.1",
+        "GCA_001480915.1",
+        "GCA_002138035.1",
+        "GCA_002138165.1",
+        "GCA_002148725.1",
+        "GCA_002184265.1",
+        "GCA_003073615.1",
+        "GCA_003145805.1",
+        "GCA_003775325.1",
+        "GCA_003969355.1",
+        "GCA_024706725.1",
+        "GCA_024715575.1",
+        "GCA_024716375.1",
+        "GCA_024719875.1",
+        "GCA_024720095.1",
+        "GCA_025580925.2",
+        "GCA_025783275.2",
+        "GCA_025786245.2",
+        "GCA_025827125.1",
+        "GCA_025828425.1",
+        "GCA_025829135.1",
+        "GCA_025829945.1",
+        "GCA_025830015.1",
+        "GCA_025831915.1",
+        "GCA_025833075.1",
+        "GCA_025833595.1",
+        "GCA_029568485.1"
+      ],
+      "identical_content_groups": [],
+      "identical_content_across_split": []
+    },
+    "cefotaxime": {
+      "metadata_rows": 600,
+      "usable": 578,
+      "train_n": 433,
+      "test_n": 145,
+      "exact_accession_overlap": [],
+      "base_accession_overlap": [],
+      "unusable_count": 22,
+      "unusable_accessions": [
+        "GCA_001720705.1",
+        "GCA_001874715.1",
+        "GCA_002796445.1",
+        "GCA_003071305.1",
+        "GCA_024738565.1",
+        "GCA_025827115.1",
+        "GCA_025827615.1",
+        "GCA_025828375.1",
+        "GCA_025829115.1",
+        "GCA_025829315.1",
+        "GCA_025829935.1",
+        "GCA_025829945.1",
+        "GCA_025830655.1",
+        "GCA_025832205.1",
+        "GCA_025832515.1",
+        "GCA_025833075.1",
+        "GCA_025833595.1",
+        "GCA_027948005.1",
+        "GCA_027948485.1",
+        "GCA_027948865.1",
+        "GCA_027950085.1",
+        "GCA_027950125.1"
+      ],
+      "identical_content_groups": [],
+      "identical_content_across_split": []
+    }
+  },
+  "cross_drug": {
+    "unique_train_accessions": 1170,
+    "unique_test_accessions": 402,
+    "accessions_in_both_roles": 48,
+    "detail": [
+      {
+        "accession": "GCA_000566905.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_000937495.2",
+        "test_for": [
+          "meropenem",
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_001441415.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_001441565.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_001874945.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem",
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_002192315.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_003000615.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_003288375.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_004799225.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_006265085.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_012773715.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_015671605.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_015672775.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_016527955.2",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_016536875.2",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_016536925.2",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_016537625.2",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_016537745.2",
+        "test_for": [
+          "ciprofloxacin",
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_019258165.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_019258905.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_019927485.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_019928505.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_019928565.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_022315655.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_022315935.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "ciprofloxacin",
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_022315975.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_023880465.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_025828495.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_025831055.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_025832775.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_025833755.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_031045875.2",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_032330095.2",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_043860235.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_043863365.1",
+        "test_for": [
+          "meropenem",
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_043863405.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem",
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_043904905.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_043905605.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_046376305.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_046376385.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_049209655.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      },
+      {
+        "accession": "GCA_049266275.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_049383445.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_049383925.1",
+        "test_for": [
+          "meropenem"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_050502255.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_050502735.1",
+        "test_for": [
+          "cefotaxime"
+        ],
+        "train_for": [
+          "ciprofloxacin"
+        ]
+      },
+      {
+        "accession": "GCA_050915235.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "cefotaxime"
+        ]
+      },
+      {
+        "accession": "GCA_053665735.1",
+        "test_for": [
+          "ciprofloxacin"
+        ],
+        "train_for": [
+          "meropenem"
+        ]
+      }
+    ]
+  },
+  "global_pool": {
+    "genome_files": 1765,
+    "unique_accessions": 1765,
+    "base_accessions_with_multiple_versions": {},
+    "empty_genome_files": [
+      "GCA_001243515.1",
+      "GCA_001272465.1",
+      "GCA_001480915.1",
+      "GCA_001706735.2",
+      "GCA_001720705.1",
+      "GCA_001874715.1",
+      "GCA_001875125.1",
+      "GCA_001875205.1",
+      "GCA_002055765.1",
+      "GCA_002136605.1",
+      "GCA_002137345.1",
+      "GCA_002138035.1",
+      "GCA_002138165.1",
+      "GCA_002144725.1",
+      "GCA_002148725.1",
+      "GCA_002184265.1",
+      "GCA_002197225.1",
+      "GCA_002202175.1",
+      "GCA_002796445.1",
+      "GCA_003031795.1",
+      "GCA_003071305.1",
+      "GCA_003073615.1",
+      "GCA_003073795.1",
+      "GCA_003145805.1",
+      "GCA_003324405.1",
+      "GCA_003773525.1",
+      "GCA_003773965.1",
+      "GCA_003775325.1",
+      "GCA_003775545.1",
+      "GCA_003951195.1",
+      "GCA_003952055.1",
+      "GCA_003968135.1",
+      "GCA_003968295.1",
+      "GCA_003969355.1",
+      "GCA_003969655.1",
+      "GCA_024165625.1",
+      "GCA_024165985.1",
+      "GCA_024706725.1",
+      "GCA_024715015.1",
+      "GCA_024715575.1",
+      "GCA_024716375.1",
+      "GCA_024719875.1",
+      "GCA_024720095.1",
+      "GCA_024734815.1",
+      "GCA_024738565.1",
+      "GCA_025580485.2",
+      "GCA_025580725.2",
+      "GCA_025580925.2",
+      "GCA_025783275.2",
+      "GCA_025786245.2",
+      "GCA_025786915.2",
+      "GCA_025827115.1",
+      "GCA_025827125.1",
+      "GCA_025827615.1",
+      "GCA_025828375.1",
+      "GCA_025828425.1",
+      "GCA_025829115.1",
+      "GCA_025829135.1",
+      "GCA_025829315.1",
+      "GCA_025829395.1",
+      "GCA_025829935.1",
+      "GCA_025829945.1",
+      "GCA_025830015.1",
+      "GCA_025830655.1",
+      "GCA_025831915.1",
+      "GCA_025832205.1",
+      "GCA_025832515.1",
+      "GCA_025833075.1",
+      "GCA_025833595.1",
+      "GCA_026421005.1",
+      "GCA_027948005.1",
+      "GCA_027948485.1",
+      "GCA_027948865.1",
+      "GCA_027950085.1",
+      "GCA_027950125.1",
+      "GCA_029568485.1",
+      "GCA_029635965.2"
+    ]
+  },
+  "summary": {
+    "PASS": true,
+    "problems": []
+  }
+}

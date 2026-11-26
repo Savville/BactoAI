@@ -215,7 +215,7 @@ function HelixCanvas() {
 const words = ["Antibiotic", "resistance", "decisions", "in", "minutes,", "not", "days."];
 
 const stats = [
-  { k: "0.952", label: "ROC-AUC on Meropenem", sub: "Internal validation" },
+  { k: "0.942", label: "ROC-AUC on Meropenem", sub: "Internal holdout (5-model ensemble)" },
   { k: "<10", label: "under 10 minutes from genome to result", sub: "vs. 48–72 hrs lab" },
   {
     k: "3",
