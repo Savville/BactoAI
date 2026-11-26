@@ -34,6 +34,12 @@ desktop.ini
 # Internal / Not for GitHub
 DOCS/
 deliverables/
+docs/development/
+development_target/
+
+# Local archive of outdated, superseded and duplicate material.
+# Index and rationale: _archive/README.md — status ledger: DOCUMENT_HISTORY.md
+_archive/
 test.zip
 test_dataset/
 test_genomes/
