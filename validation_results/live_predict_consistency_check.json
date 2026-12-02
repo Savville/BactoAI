@@ -7,12 +7,16 @@
     "numpy_runtime": "2.4.2",
     "joblib_runtime": "1.5.3",
     "lightgbm_runtime": "4.7.0",
-    "training_pins": {
+    "declared_requirements": {
       "scikit_learn": "1.7.2",
       "xgboost": "3.2.0",
       "numpy": "2.4.2",
       "joblib": "1.5.3",
       "lightgbm": ">=4.0.0"
+    },
+    "training_version_evidence": {
+      "scikit_learn": "1.7.2 recorded in the serialized estimator metadata",
+      "xgboost": "Not confirmed; loading emits a serialized-model compatibility warning"
     }
   },
   "per_drug": {
@@ -139,7 +143,7 @@
     "cefotaxime": {
       "n_checked": 10,
       "max_abs_probability_diff": 4.419374092234918e-07,
-      "max_abs_threshold_diff": 7.228516671897722e-07,
+      "max_abs_threshold_diff": 4.98501389500916e-07,
       "label_mismatches": 0,
       "confidence_mismatches": 0,
       "all_match": true,
