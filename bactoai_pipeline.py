@@ -42,6 +42,15 @@ try:
 except ImportError:
     HAS_IMBALSED_LEARN = False
 
+# Feature primitives live in a separate importable module so that vectorizers
+# saved by joblib/pickle reference a stable module instead of __main__.
+from bactoai_features import (  # noqa: E402
+    KmerVectorizer,
+    read_fasta,
+    _KmerDoc,
+    _kmer_analyzer,
+)
+
 # =====================================================================
 # Configuration
 # =====================================================================
@@ -98,31 +107,21 @@ KNOWN_AMR_SIGNATURES = {
 # =====================================================================
 # Helpers
 # =====================================================================
-def read_fasta(path):
-    """Concatenate all contigs in a FASTA file into one string."""
-    seq = ""
-    try:
-        _open = gzip.open if path.endswith(".gz") else open
-        with _open(path, "rt") as fh:
-            for record in SeqIO.parse(fh, "fasta"):
-                seq += str(record.seq).upper()
-    except Exception as e:
-        print(f"    Error reading {path}: {e}")
-    return seq
-
-
 def build_kmers(seq, k):
     """Return space-separated k-mer string from a DNA sequence."""
     return " ".join(seq[i:i+k] for i in range(len(seq) - k + 1))
 
 
 def extract_gene_signatures(seq):
-    """Extract presence/absence of known AMR gene signatures from genome sequence."""
-    kmers_in_seq = set(seq[i:i+6] for i in range(len(seq) - 5))
-    genes = {}
-    for gene, sigs in KNOWN_AMR_SIGNATURES.items():
-        genes[gene] = int(any(s in kmers_in_seq for s in sigs))
-    return genes
+    """Extract presence/absence of known AMR gene signatures from genome sequence.
+
+    Uses substring search instead of materialising every 6-mer: a signature is
+    present iff it occurs as a substring, and ``in`` is a C-level scan. This is
+    equivalent to the previous set-based check but far cheaper for large
+    genomes (no ~5M-element set per genome).
+    """
+    return {gene: int(any(s in seq for s in sigs))
+            for gene, sigs in KNOWN_AMR_SIGNATURES.items()}
 
 
 def get_confidence_level(uncertainty, mean_prob):
@@ -150,7 +149,8 @@ def get_adaptive_threshold(mean_prob, uncertainty):
 # =====================================================================
 # Phase A: Feature extraction (same as v3)
 # =====================================================================
-def extract_features(metadata_df, vectorizer=None, selector=None, training=True):
+def extract_features(metadata_df, vectorizer=None, selector=None, training=True,
+                     fast_kmers=False):
     """Load genomes, build k-mer matrix + gene signature features."""
     from scipy.sparse import hstack, csr_matrix
     
@@ -184,11 +184,13 @@ def extract_features(metadata_df, vectorizer=None, selector=None, training=True)
             missing += 1
             continue
 
-        seqs.append(build_kmers(seq, KMER_SIZE))
+        seqs.append(_KmerDoc(fna))
         gene_row = extract_gene_signatures(seq)
         gene_rows.append(gene_row)
         labels.append(label)
         species.append(sp)
+        if len(seqs) % 25 == 0:
+            print(f"    ... {len(seqs)} genomes read", flush=True)
 
     print(f"  Loaded {len(seqs)} | Skipped (missing): {missing}")
     y        = np.array(labels, dtype=int)
@@ -198,7 +200,11 @@ def extract_features(metadata_df, vectorizer=None, selector=None, training=True)
 
     # Vectorise k-mers
     if training:
-        vectorizer = CountVectorizer(lowercase=False, min_df=2)
+        if fast_kmers:
+            vectorizer = KmerVectorizer(k=KMER_SIZE, min_df=2)
+        else:
+            vectorizer = CountVectorizer(lowercase=False, min_df=2,
+                                         analyzer=_kmer_analyzer)
         X_raw_kmers = vectorizer.fit_transform(seqs)
     else:
         X_raw_kmers = vectorizer.transform(seqs)
@@ -321,7 +327,8 @@ def train_deep_ensemble(X, y, sp_arr, antibiotic):
     print(f"  {'─'*50}")
     print(f"    Overall Accuracy:    {overall_acc:.4f}")
     print(f"    Overall ROC-AUC:     {overall_auc:.4f}")
-    print(f"    Per-Model AUC Range: [{all_preds.shape[0]:.4f} min, {np.array([roc_auc_score(y_te, p) for p in all_preds]).min():.4f} - {np.array([roc_auc_score(y_te, p) for p in all_preds]).max():.4f}]")
+    _per_model_aucs = np.array([roc_auc_score(y_te, p) for p in all_preds])
+    print(f"    Per-Model AUC Range: [{_per_model_aucs.min():.4f} - {_per_model_aucs.max():.4f}]")
     print(f"{'='*60}")
 
     # Save individual models
@@ -532,6 +539,8 @@ if __name__ == "__main__":
     parser.add_argument("--antibiotic", default=None,
                         choices=list(ANTIBIOTIC_FILES.keys()),
                         help="Train only one antibiotic")
+    parser.add_argument("--fast-kmers", action="store_true",
+                        help="Use the numpy k-mer histogram vectorizer (much faster for large corpora)")
     parser.add_argument("--predict", action="store_true",
                         help="Predict resistance with uncertainty estimates")
     parser.add_argument("--fasta",   default=None,
@@ -557,7 +566,8 @@ if __name__ == "__main__":
             print(f"{'#'*60}")
 
             df = pd.read_csv(meta_file)
-            X, y, sp_arr, vec, sel, gene_df = extract_features(df)
+            X, y, sp_arr, vec, sel, gene_df = extract_features(
+                df, fast_kmers=args.fast_kmers)
 
             if X.shape[0] == 0:
                 print(f"  No genomes for {ab}. Skipping.")

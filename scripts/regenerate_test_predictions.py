@@ -23,6 +23,17 @@ sys.path.insert(0, ROOT)
 os.chdir(ROOT)
 from bactoai_pipeline import build_kmers, extract_gene_signatures, read_fasta
 
+# Compatibility shim: models trained by running ``python bactoai_pipeline.py``
+# as a script store the vectorizer's analyzer as ``__main__._kmer_analyzer``.
+# Make those names resolvable from this script's __main__ so artifacts saved by
+# that route load here (and in any other entry point).
+import __main__ as _main
+import bactoai_features as _bp
+for _name in ("_kmer_analyzer", "_KmerDoc", "KmerVectorizer", "_fast_kmer_counts"):
+    if not hasattr(_main, _name) and hasattr(_bp, _name):
+        setattr(_main, _name, getattr(_bp, _name))
+del _main, _bp, _name
+
 DATA = "data"
 GEN = os.path.join(DATA, "genomes")
 MODELS = os.path.join(DATA, "models_v4")
@@ -145,6 +156,7 @@ def main():
     ap.add_argument("--workers", type=int, default=min(8, os.cpu_count() or 1))
     args = ap.parse_args()
 
+    os.makedirs(OUT, exist_ok=True)
     drugs = [args.drug] if args.drug else list(DRUGS)
     manifest = {}
     all_metrics = {}
@@ -152,8 +164,23 @@ def main():
         t0 = time.time()
         cfg = DRUGS[ab]
         test = split_for(ab)
-        assert len(test) == cfg["expect_n"], (ab, len(test))
-        assert int((test.resistant == 1).sum()) == cfg["expect_R"], (ab, int((test.resistant == 1).sum()))
+
+        # Expected test size / class counts come from the summary written by the
+        # same training run, NOT from the hardcoded values above (those describe
+        # the original 600-row NCBI-only run and will not match a retrain on a
+        # different corpus, e.g. one enriched with African isolates).
+        expect_n, expect_R = cfg["expect_n"], cfg["expect_R"]
+        summary_path = os.path.join(MODELS, f"summary_{ab}.json")
+        if os.path.exists(summary_path):
+            with open(summary_path) as f:
+                s = json.load(f)
+            expect_n = int(s["n_test_resistant"]) + int(s["n_test_susceptible"])
+            expect_R = int(s["n_test_resistant"])
+            print(f"  expectations from summary_{ab}.json: n={expect_n} R={expect_R}")
+
+        assert len(test) == expect_n, (ab, len(test), expect_n)
+        assert int((test.resistant == 1).sum()) == expect_R, \
+            (ab, int((test.resistant == 1).sum()), expect_R)
         print(f"\n=== {ab}: reconstructed test n={len(test)} R={int((test.resistant==1).sum())} S={int((test.resistant==0).sum())} ===", flush=True)
 
         asset_files = [os.path.join(MODELS, f"model_{ab}_model{i}.joblib") for i in range(NUM)]

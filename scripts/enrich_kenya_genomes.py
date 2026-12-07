@@ -63,9 +63,10 @@ CREDENTIALS_PATH = os.path.join(PROJECT_ROOT, "credentials.json")
 # Source 1: NCBI BigQuery — AST + Country
 # =====================================================================
 
-def query_bigquery_kenya(client, antibiotic, limit=5000):
-    """Query BigQuery for Kenyan/East African isolates with AST for a specific antibiotic."""
-    country_conditions = " OR ".join([f"t.geo_loc_name LIKE '%{c}%'" for c in KENYA_COUNTRIES])
+def query_bigquery_kenya(client, antibiotic, limit=5000, africa_wide=False):
+    """Query BigQuery for Kenyan/East African (or Africa-wide) isolates with AST for a specific antibiotic."""
+    countries = AFRICA_COUNTRIES if africa_wide else KENYA_COUNTRIES
+    country_conditions = " OR ".join([f"t.geo_loc_name LIKE '%{c}%'" for c in countries])
     
     sql = (
         "SELECT t.target_acc, t.taxgroup_name, t.asm_acc, t.collection_date,"
@@ -127,26 +128,21 @@ def query_bigquery_africa_summary(client):
 # =====================================================================
 
 def download_genome_ncbi(asm_acc, output_dir, timeout=120, retries=3):
-    """Download a genome FASTA from NCBI Datasets API."""
-    url = f"https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/{asm_acc}"
-    
+    """Download a genome FASTA from NCBI Datasets v2 /download endpoint."""
+    import io, zipfile
+    url = f"https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/{asm_acc}/download?include_annotation_type=GENOME_FASTA"
+
     for attempt in range(1, retries + 1):
         try:
             r = requests.get(url, timeout=timeout)
             if r.status_code == 200:
-                data = r.json()
-                # Extract FASTA from the response
-                for genome in data.get("genome", {}).get("data", []):
-                    for accession in genome.get("accessions", []):
-                        if accession.get("accession") == asm_acc:
-                            fasta_url = accession.get("fasta_url")
-                            if fasta_url:
-                                fa_r = requests.get(fasta_url, timeout=timeout)
-                                if fa_r.status_code == 200:
-                                    out_path = os.path.join(output_dir, f"{asm_acc}.fna")
-                                    with open(out_path, "wb") as f:
-                                        f.write(fa_r.content)
-                                    return asm_acc, True
+                with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
+                    fna_names = [n for n in zf.namelist() if n.endswith((".fna", ".fa", ".fasta"))]
+                    if fna_names:
+                        out_path = os.path.join(output_dir, f"{asm_acc}.fna")
+                        with open(out_path, "wb") as f:
+                            f.write(zf.read(fna_names[0]))
+                        return asm_acc, True
                 return asm_acc, False
             elif r.status_code == 429:
                 wait = 10 * attempt
@@ -392,6 +388,7 @@ def main():
     parser.add_argument("--all", action="store_true", help="Run everything")
     parser.add_argument("--limit", type=int, default=5000, help="Max rows per query")
     parser.add_argument("--workers", type=int, default=4, help="Download workers")
+    parser.add_argument("--africa", action="store_true", help="Query all African countries instead of East Africa only")
     args = parser.parse_args()
     
     run_all = args.all or args.dry_run or args.download or args.report
@@ -424,7 +421,7 @@ def main():
     if client:
         print("\n[3] Querying Kenya AST data from BigQuery...")
         for ab in TARGET_ANTIBIOTICS:
-            df = query_bigquery_kenya(client, ab, limit=args.limit)
+            df = query_bigquery_kenya(client, ab, limit=args.limit, africa_wide=args.africa)
             if not df.empty:
                 kenya_ast_df = pd.concat([kenya_ast_df, df], ignore_index=True)
             print(f"  {ab}: {len(df)} records")

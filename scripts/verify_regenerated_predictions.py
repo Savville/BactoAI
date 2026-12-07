@@ -31,6 +31,7 @@ def sha256(path):
 
 
 def main():
+    os.makedirs("validation_results", exist_ok=True)
     out = {"per_drug": {}, "model_sha256": {}}
     ok_all = True
     for ab, (csv_path, summary_path, calib_path) in FILES.items():

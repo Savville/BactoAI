@@ -264,15 +264,15 @@ def query_ast_enrichment(client, antibiotic, limit=5000, country_filter=None):
 def query_multiantibiotic_panel(client, limit=5000):
     """Query isolates with full AST panels."""
     sql = (
-        "SELECT"
-        "  t.target_acc, t.taxgroup_name, t.asm_acc, t.collection_date,"
-        "  t.geo_loc_name, t.isolation_source, a.antibiotic, a.phenotype"
-        f"FROM `{DATASET}.{TABLE}` t"
-        "CROSS JOIN UNNEST(t.AST_phenotypes) AS a"
-        "WHERE LOWER(a.phenotype) IN ('r', 's', 'resistant', 'susceptible')"
-        "  AND t.asm_acc IS NOT NULL"
-        "  AND t.taxgroup_name IN ('Escherichia coli and Shigella', 'Klebsiella pneumoniae')"
-        "ORDER BY t.collection_date DESC"
+        "SELECT "
+        "  t.target_acc, t.taxgroup_name, t.asm_acc, t.collection_date, "
+        "  t.geo_loc_name, t.isolation_source, a.antibiotic, a.phenotype "
+        f"FROM `{DATASET}.{TABLE}` t "
+        "CROSS JOIN UNNEST(t.AST_phenotypes) AS a "
+        "WHERE LOWER(a.phenotype) IN ('r', 's', 'resistant', 'susceptible') "
+        "  AND t.asm_acc IS NOT NULL "
+        "  AND t.taxgroup_name IN ('Escherichia coli and Shigella', 'Klebsiella pneumoniae') "
+        "ORDER BY t.collection_date DESC "
         f"LIMIT {limit}"
     )
 
