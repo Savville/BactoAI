@@ -39,6 +39,13 @@ split.
   `MyDrive/bactoai_v5/amrfinder_db.tar.gz`, `MyDrive/bactoai_v5/genomes_fna.tar.gz`.
   Smoke test passed (AMR genes + point mutations such as `parC_S80I`).
 - **Not done:** the batch (0/300 so far), parse, manifest.
+- **New batch (task B):** the NCBI pan-African enrichment added **565 AST records
+  = 248 unique genomes** (meropenem +248, ciprofloxacin +239, cefotaxime +78
+  accession×drug rows; the meropenem set is a superset). 565 is rows, not genomes.
+  Full table: `validation_results/new_batch_provenance_and_overlap.csv`; recovered
+  metadata: `validation_results/new_batch_ncbi_bigquery.csv`. **0 overlap** with the
+  audited 1,673 by `asm_acc`, `target_acc` and genome SHA-256. **Not used in any
+  deployed model.** The label method/breakpoint is not in the NCBI source.
 
 ## Key paths
 

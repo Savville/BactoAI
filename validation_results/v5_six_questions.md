@@ -53,10 +53,13 @@ Provenance, as run:
 
 *New = accession×drug rows, not genomes. The unique genome count is 248.*
 
-The union is **248 unique new genomes**: the +248 / +239 / +78 are accession×drug
-rows, and the meropenem set (248) is a superset of the ciprofloxacin (239) and
-cefotaxime (78) sets. The "565" figure is a row count, not a genome count. **The
-brief's 210 / 207 / 168 matches neither.** Stored copies:
+**565 is AST records, not genomes.** The BigQuery enrichment returned **565 AST
+rows** — one per (genome, antibiotic) test — because a genome tested for several
+drugs contributes several rows. Those 565 records map to **248 unique physical
+genomes (assemblies)**, which is what the merge staged (`Staged 248 new FASTA files
+into data/genomes/`). The meropenem set (248) is a superset of the ciprofloxacin
+(239) and cefotaxime (78) sets. **The brief's 210 / 207 / 168 matches neither
+figure.** Stored copies:
 [bactoai_retrained_artifacts/data/metadata_*.csv](../bactoai_retrained_artifacts/data/metadata_meropenem.csv)
 (848 / 839 / 678 rows).
 
