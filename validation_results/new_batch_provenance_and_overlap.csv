@@ -1,0 +1,566 @@
+antibiotic,target_acc,asm_acc,phenotype,resistant,country,species,label_source,label_method,genome_present,genome_sha256,audited_asm_overlap,audited_target_overlap,manifest_split,verdict
+meropenem,,GCA_060272055.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270675.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270655.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271955.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272475.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272135.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272035.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271935.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272235.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271895.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272275.1,intermediate,0,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271855.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270905.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272175.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270575.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060298595.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060056825.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270535.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272075.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272105.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270495.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271875.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272535.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272245.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272395.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060298635.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271835.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272365.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060294565.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271915.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270735.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270815.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272155.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270545.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272315.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270475.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272545.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272425.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272185.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270595.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272485.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272455.1,susceptible,0,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270695.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270795.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272295.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060298615.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272575.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272355.1,susceptible,0,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271975.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270715.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270935.1,intermediate,0,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270615.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270515.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271995.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270635.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060294585.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272015.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272095.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270895.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272215.1,susceptible,0,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270835.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060056845.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270875.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060056785.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060298655.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272335.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270755.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272415.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060272515.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270855.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271095.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060298555.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271255.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271295.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270435.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060298565.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271135.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271375.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271115.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271155.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060294535.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271185.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271175.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271275.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270455.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271555.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271615.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271455.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271515.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271575.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271475.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271525.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271435.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271635.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271665.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271485.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271785.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271755.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271725.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271395.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271715.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271355.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271695.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271595.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271815.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271775.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271415.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271655.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271215.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271055.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271235.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271335.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060271305.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905545.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905485.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905665.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_020552715.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_020552755.1,susceptible,0,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905445.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905465.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905565.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905405.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905285.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905325.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905245.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_024580275.2,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268655.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060269875.1,resistant,1,Morocco,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268635.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060270015.1,resistant,1,South Africa,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060299875.1,resistant,1,Kenya,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268875.1,resistant,1,South Africa,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268715.1,resistant,1,Kenya,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268765.1,susceptible,0,Tunisia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268965.1,susceptible,0,Morocco,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060269895.1,resistant,1,Morocco,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060268755.1,resistant,1,Tunisia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_060269375.1,susceptible,0,South Africa,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_024580195.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_024580135.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_019927405.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_019927425.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_024580225.1,susceptible,0,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905165.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_019927655.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_019927625.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_008704215.1,resistant,1,South Africa: Gauteng,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450525.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450595.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450355.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450395.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_008704045.1,resistant,1,South Africa: Gauteng,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450715.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863535.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863475.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450515.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043904825.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450375.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863555.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043904805.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_008704055.1,resistant,1,South Africa: Gauteng,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_008704145.1,intermediate,0,South Africa: Gauteng,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_037450425.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863385.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863305.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863165.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863145.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863265.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863185.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_020407015.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_019928365.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_019928405.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860455.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043861575.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863105.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863085.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863025.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863045.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860395.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859975.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860055.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860435.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860255.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859855.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859795.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859615.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859835.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859655.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859995.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859495.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859815.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859485.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859365.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859295.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905525.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043858445.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043860075.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043905305.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043904745.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043904865.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043863205.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043861595.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043858235.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043859635.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_043858345.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586925.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586145.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587165.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589185.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587265.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589705.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048585985.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587155.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586065.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048585885.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587215.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589085.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589945.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586815.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586905.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589205.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589525.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589125.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589625.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589325.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589105.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587285.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589425.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589545.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589765.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586885.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586775.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586165.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587135.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587115.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587035.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586965.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586715.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586005.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048589345.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586975.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048587195.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048586025.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+meropenem,,GCA_048585905.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272355.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270575.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270495.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270545.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271875.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272395.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060294565.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270475.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060056825.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271835.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272315.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272215.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060298595.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270655.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270635.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270695.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272545.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272235.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272245.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270675.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270595.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270715.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272455.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270905.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272485.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270535.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270755.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272575.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271955.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060298615.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272075.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271915.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270835.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272275.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271975.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272515.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270875.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270935.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272175.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060298635.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270615.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271855.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271895.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270795.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272535.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272135.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271995.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060298655.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272185.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272055.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060056845.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272365.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272095.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272425.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270735.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272155.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272105.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060056785.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270815.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270515.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272335.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270855.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272475.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272415.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272035.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270895.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060294585.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272015.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060272295.1,resistant,1,Egypt,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271935.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271095.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271295.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060298555.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271255.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270435.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060298565.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271135.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271375.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271115.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271155.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060294535.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271185.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271175.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271275.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271555.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271485.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271475.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271635.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271665.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271525.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270455.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271435.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271615.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271455.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271575.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271515.1,susceptible,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271395.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271725.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271785.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271595.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271355.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271715.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271755.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271695.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271815.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271655.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271415.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271775.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271215.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271055.1,intermediate,0,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271235.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271335.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060271305.1,resistant,1,Zambia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905545.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905665.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905485.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905565.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905405.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905465.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905445.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905245.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905325.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_024580275.2,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060269895.1,resistant,1,Morocco,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060270015.1,resistant,1,South Africa,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268755.1,resistant,1,Tunisia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268715.1,resistant,1,Kenya,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060269875.1,resistant,1,Morocco,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268965.1,resistant,1,Morocco,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268765.1,susceptible,0,Tunisia,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060299875.1,resistant,1,Kenya,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060269375.1,susceptible,0,South Africa,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268875.1,resistant,1,South Africa,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268635.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_060268655.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_024580195.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_024580135.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_019927405.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_019927425.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_024580225.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905165.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_019927655.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_019927625.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450355.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863535.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450375.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863555.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043904825.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450425.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863475.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450525.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450395.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450715.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450595.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_037450515.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043904805.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863385.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863305.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863185.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863265.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863165.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863145.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_020407015.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_019928365.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_019928405.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860455.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863105.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863045.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863085.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043863025.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043861575.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860435.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860395.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859975.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860055.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860255.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859815.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859795.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859835.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859615.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859995.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859855.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859655.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859365.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859485.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905525.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859295.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043858445.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043905305.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043904865.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043904745.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043860075.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043858235.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043859635.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_043858345.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587215.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587155.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586925.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589325.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589205.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589125.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589625.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587265.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589705.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587165.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048585885.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048585985.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587135.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589545.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586065.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587115.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586715.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586815.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586905.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586165.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587285.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586145.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586025.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586965.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048585905.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589345.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587195.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589185.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589945.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589085.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589525.1,intermediate,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589425.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589105.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048589765.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586775.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048587035.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586975.1,resistant,1,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586885.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+ciprofloxacin,,GCA_048586005.1,susceptible,0,Nigeria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905545.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905665.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905485.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905405.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905445.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905565.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905465.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_024580275.2,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905325.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905245.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_024580195.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_024580135.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_019927405.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_019927425.2,susceptible,0,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_024580225.1,resistant,1,South Africa: Pretoria,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905165.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_019927655.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_019927625.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863555.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450375.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043904805.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450425.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863535.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450715.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863475.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450515.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450595.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450355.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450525.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_037450395.1,susceptible,0,Nigeria: Jos,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043904825.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863305.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863385.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863145.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863185.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863265.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863165.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_020407015.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_019928365.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_019928405.2,resistant,1,Kenya: Nairobi,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863105.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860455.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863025.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043861575.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863045.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863085.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859975.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860395.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860435.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860055.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860255.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859855.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859615.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859655.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859795.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859815.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859835.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859495.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859995.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859485.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859285.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859365.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905525.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043858445.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859295.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043905305.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043860075.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043861595.1,intermediate,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043904745.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043863205.1,susceptible,0,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043904865.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043858235.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043859635.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
+cefotaxime,,GCA_043858345.1,resistant,1,Tunisia: Sfax,,NCBI Pathogen Detection AST (database-inferred),not recorded (no breakpoint/method/year),False,,False,False,,independent test candidate
