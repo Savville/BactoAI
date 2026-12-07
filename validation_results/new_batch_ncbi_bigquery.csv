@@ -1,0 +1,566 @@
+asm_acc,target_acc,taxgroup_name,collection_date,geo_loc_name,isolation_source,biosample_acc,bioproject_acc,antibiotic,phenotype
+GCA_060270905.1,PDT003340196.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434816,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270905.1,PDT003340196.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434816,PRJNA1322038,meropenem,intermediate
+GCA_043863555.1,PDT002391450.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765561,PRJNA1160997,cefotaxime,resistant
+GCA_043863555.1,PDT002391450.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765561,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863555.1,PDT002391450.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765561,PRJNA1160997,meropenem,resistant
+GCA_043859485.1,PDT002391503.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765513,PRJNA1160997,cefotaxime,resistant
+GCA_043859485.1,PDT002391503.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765513,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859485.1,PDT002391503.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765513,PRJNA1160997,meropenem,susceptible
+GCA_060271935.1,PDT003340001.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434762,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271935.1,PDT003340001.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434762,PRJNA1322038,meropenem,intermediate
+GCA_060272215.1,PDT003340015.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434748,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272215.1,PDT003340015.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434748,PRJNA1322038,meropenem,susceptible
+GCA_060294535.1,PDT003341688.1,Klebsiella pneumoniae,2022-05-19,Zambia,hospital,SAMN51434559,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060294535.1,PDT003341688.1,Klebsiella pneumoniae,2022-05-19,Zambia,hospital,SAMN51434559,PRJNA1322038,meropenem,susceptible
+GCA_043860495.1,PDT002391481.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765533,PRJNA1160997,cefotaxime,resistant
+GCA_043860495.1,PDT002391481.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765533,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860495.1,PDT002391481.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765533,PRJNA1160997,meropenem,resistant
+GCA_060272535.1,PDT003340031.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434732,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272535.1,PDT003340031.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434732,PRJNA1322038,meropenem,resistant
+GCA_043859975.1,PDT002391491.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765524,PRJNA1160997,cefotaxime,resistant
+GCA_043859975.1,PDT002391491.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765524,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859975.1,PDT002391491.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765524,PRJNA1160997,meropenem,resistant
+GCA_060298655.1,PDT003341521.1,Acinetobacter baumannii,2022-12-31,Egypt,hospital,SAMN51434386,PRJNA1322038,ciprofloxacin,resistant
+GCA_060298655.1,PDT003341521.1,Acinetobacter baumannii,2022-12-31,Egypt,hospital,SAMN51434386,PRJNA1322038,meropenem,resistant
+GCA_043859815.1,PDT002391497.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765518,PRJNA1160997,cefotaxime,susceptible
+GCA_043859815.1,PDT002391497.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765518,PRJNA1160997,ciprofloxacin,susceptible
+GCA_043859815.1,PDT002391497.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765518,PRJNA1160997,meropenem,susceptible
+GCA_060271815.1,PDT003339995.1,Klebsiella pneumoniae,2022-04-11,Zambia,hospital,SAMN51434768,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271815.1,PDT003339995.1,Klebsiella pneumoniae,2022-04-11,Zambia,hospital,SAMN51434768,PRJNA1322038,meropenem,susceptible
+GCA_048587135.1,PDT002674914.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204715,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587135.1,PDT002674914.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204715,PRJNA1156689,meropenem,susceptible
+GCA_019928405.2,PDT001128447.3,Klebsiella pneumoniae,2015-07-12,Kenya: Nairobi,urine,SAMN18874723,PRJNA717739,cefotaxime,resistant
+GCA_019928405.2,PDT001128447.3,Klebsiella pneumoniae,2015-07-12,Kenya: Nairobi,urine,SAMN18874723,PRJNA717739,ciprofloxacin,resistant
+GCA_019928405.2,PDT001128447.3,Klebsiella pneumoniae,2015-07-12,Kenya: Nairobi,urine,SAMN18874723,PRJNA717739,meropenem,resistant
+GCA_019927655.2,PDT001128409.3,Klebsiella pneumoniae,2018-09-26,Kenya: Nairobi,Enviromental,SAMN18874761,PRJNA717739,cefotaxime,resistant
+GCA_019927655.2,PDT001128409.3,Klebsiella pneumoniae,2018-09-26,Kenya: Nairobi,Enviromental,SAMN18874761,PRJNA717739,ciprofloxacin,susceptible
+GCA_019927655.2,PDT001128409.3,Klebsiella pneumoniae,2018-09-26,Kenya: Nairobi,Enviromental,SAMN18874761,PRJNA717739,meropenem,susceptible
+GCA_020552755.1,PDT001161722.1,Klebsiella pneumoniae,2021-01-22,South Africa: Pretoria,rectal swab of pregnant women,SAMN22169093,PRJNA769740,meropenem,susceptible
+GCA_060272335.1,PDT003340021.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434742,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272335.1,PDT003340021.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434742,PRJNA1322038,meropenem,resistant
+GCA_060270635.1,PDT003340183.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434830,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270635.1,PDT003340183.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434830,PRJNA1322038,meropenem,resistant
+GCA_060056825.1,PDT003328857.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434394,PRJNA1322038,ciprofloxacin,resistant
+GCA_060056825.1,PDT003328857.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434394,PRJNA1322038,meropenem,intermediate
+GCA_043904805.1,PDT002391448.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765563,PRJNA1160997,cefotaxime,resistant
+GCA_043904805.1,PDT002391448.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765563,PRJNA1160997,ciprofloxacin,resistant
+GCA_043904805.1,PDT002391448.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765563,PRJNA1160997,meropenem,intermediate
+GCA_008704045.1,PDT000595117.1,Klebsiella pneumoniae,2018,South Africa: Gauteng,urine,SAMN12738927,PRJNA565241,meropenem,resistant
+GCA_060270535.1,PDT003340178.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434835,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270535.1,PDT003340178.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434835,PRJNA1322038,meropenem,resistant
+GCA_020407015.2,PDT001149149.2,Klebsiella pneumoniae,2015-11-16,Kenya: Nairobi,not collected,SAMN18874724,PRJNA717739,cefotaxime,resistant
+GCA_020407015.2,PDT001149149.2,Klebsiella pneumoniae,2015-11-16,Kenya: Nairobi,not collected,SAMN18874724,PRJNA717739,ciprofloxacin,resistant
+GCA_020407015.2,PDT001149149.2,Klebsiella pneumoniae,2015-11-16,Kenya: Nairobi,not collected,SAMN18874724,PRJNA717739,meropenem,resistant
+GCA_060270795.1,PDT003340191.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434822,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270795.1,PDT003340191.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434822,PRJNA1322038,meropenem,intermediate
+GCA_048586885.1,PDT002674903.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204728,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586885.1,PDT002674903.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204728,PRJNA1156689,meropenem,susceptible
+GCA_048587215.1,PDT002674918.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204711,PRJNA1156689,ciprofloxacin,resistant
+GCA_048587215.1,PDT002674918.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204711,PRJNA1156689,meropenem,susceptible
+GCA_060271895.1,PDT003339999.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434764,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271895.1,PDT003339999.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434764,PRJNA1322038,meropenem,susceptible
+GCA_048586065.1,PDT002674863.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204770,PRJNA1156689,ciprofloxacin,resistant
+GCA_048586065.1,PDT002674863.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204770,PRJNA1156689,meropenem,susceptible
+GCA_060268875.1,PDT003340163.1,Pseudomonas aeruginosa,2019-12-31,South Africa,hospital,SAMN51434923,PRJNA1322038,ciprofloxacin,resistant
+GCA_060268875.1,PDT003340163.1,Pseudomonas aeruginosa,2019-12-31,South Africa,hospital,SAMN51434923,PRJNA1322038,meropenem,resistant
+GCA_024580275.2,PDT002250811.1,Acinetobacter baumannii,2020,South Africa: Pretoria,pus aspirate,SAMN29928039,PRJNA861833,cefotaxime,resistant
+GCA_024580275.2,PDT002250811.1,Acinetobacter baumannii,2020,South Africa: Pretoria,pus aspirate,SAMN29928039,PRJNA861833,ciprofloxacin,resistant
+GCA_024580275.2,PDT002250811.1,Acinetobacter baumannii,2020,South Africa: Pretoria,pus aspirate,SAMN29928039,PRJNA861833,meropenem,resistant
+GCA_048587165.1,PDT002674916.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204712,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587165.1,PDT002674916.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204712,PRJNA1156689,meropenem,susceptible
+GCA_060268655.1,PDT003340152.1,Pseudomonas aeruginosa,2019-12-31,Nigeria,hospital,SAMN51434935,PRJNA1322038,ciprofloxacin,resistant
+GCA_060268655.1,PDT003340152.1,Pseudomonas aeruginosa,2019-12-31,Nigeria,hospital,SAMN51434935,PRJNA1322038,meropenem,susceptible
+GCA_060298555.1,PDT003341515.1,Acinetobacter baumannii,2022-07-20,Zambia,hospital,SAMN51434390,PRJNA1322038,ciprofloxacin,resistant
+GCA_060298555.1,PDT003341515.1,Acinetobacter baumannii,2022-07-20,Zambia,hospital,SAMN51434390,PRJNA1322038,meropenem,susceptible
+GCA_060270595.1,PDT003340181.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434832,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270595.1,PDT003340181.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434832,PRJNA1322038,meropenem,intermediate
+GCA_019928365.2,PDT001128445.3,Klebsiella pneumoniae,2015-09-29,Kenya: Nairobi,blood,SAMN18874725,PRJNA717739,cefotaxime,resistant
+GCA_019928365.2,PDT001128445.3,Klebsiella pneumoniae,2015-09-29,Kenya: Nairobi,blood,SAMN18874725,PRJNA717739,ciprofloxacin,resistant
+GCA_019928365.2,PDT001128445.3,Klebsiella pneumoniae,2015-09-29,Kenya: Nairobi,blood,SAMN18874725,PRJNA717739,meropenem,resistant
+GCA_048589545.1,PDT002676301.1,Salmonella enterica,,Nigeria,,SAMN45204679,PRJNA1156689,ciprofloxacin,intermediate
+GCA_048589545.1,PDT002676301.1,Salmonella enterica,,Nigeria,,SAMN45204679,PRJNA1156689,meropenem,susceptible
+GCA_048587155.1,PDT002674915.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204713,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587155.1,PDT002674915.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204713,PRJNA1156689,meropenem,susceptible
+GCA_048589105.1,PDT002674928.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204701,PRJNA1156689,ciprofloxacin,resistant
+GCA_048589105.1,PDT002674928.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204701,PRJNA1156689,meropenem,susceptible
+GCA_043905545.1,PDT002391422.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765586,PRJNA1160997,cefotaxime,resistant
+GCA_043905545.1,PDT002391422.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765586,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905545.1,PDT002391422.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765586,PRJNA1160997,meropenem,resistant
+GCA_060271575.1,PDT003339983.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434780,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271575.1,PDT003339983.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434780,PRJNA1322038,meropenem,susceptible
+GCA_060271635.1,PDT003339986.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434777,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271635.1,PDT003339986.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434777,PRJNA1322038,meropenem,susceptible
+GCA_037450515.1,PDT002120822.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453011,PRJNA1018843,cefotaxime,susceptible
+GCA_037450515.1,PDT002120822.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453011,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450515.1,PDT002120822.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453011,PRJNA1018843,meropenem,susceptible
+GCA_043863185.1,PDT002391468.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765545,PRJNA1160997,cefotaxime,resistant
+GCA_043863185.1,PDT002391468.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765545,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863185.1,PDT002391468.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765545,PRJNA1160997,meropenem,resistant
+GCA_060271665.1,PDT003339988.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434775,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271665.1,PDT003339988.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434775,PRJNA1322038,meropenem,susceptible
+GCA_060270615.1,PDT003340182.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434831,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270615.1,PDT003340182.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434831,PRJNA1322038,meropenem,resistant
+GCA_048586715.1,PDT002674895.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204737,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586715.1,PDT002674895.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204737,PRJNA1156689,meropenem,susceptible
+GCA_043859495.1,PDT002391501.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765515,PRJNA1160997,cefotaxime,resistant
+GCA_043859495.1,PDT002391501.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765515,PRJNA1160997,meropenem,susceptible
+GCA_060272135.1,PDT003340011.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434752,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272135.1,PDT003340011.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434752,PRJNA1322038,meropenem,resistant
+GCA_060271555.1,PDT003339982.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434782,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271555.1,PDT003339982.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434782,PRJNA1322038,meropenem,susceptible
+GCA_060268715.1,PDT003340155.1,Pseudomonas aeruginosa,2019-12-31,Kenya,hospital,SAMN51434933,PRJNA1322038,ciprofloxacin,resistant
+GCA_060268715.1,PDT003340155.1,Pseudomonas aeruginosa,2019-12-31,Kenya,hospital,SAMN51434933,PRJNA1322038,meropenem,resistant
+GCA_060056845.1,PDT003330402.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434393,PRJNA1322038,ciprofloxacin,resistant
+GCA_060056845.1,PDT003330402.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434393,PRJNA1322038,meropenem,intermediate
+GCA_048587035.1,PDT002674909.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204722,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587035.1,PDT002674909.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204722,PRJNA1156689,meropenem,susceptible
+GCA_043863025.1,PDT002391472.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765541,PRJNA1160997,cefotaxime,resistant
+GCA_043863025.1,PDT002391472.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765541,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863025.1,PDT002391472.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765541,PRJNA1160997,meropenem,susceptible
+GCA_037450715.1,PDT002120827.1,Salmonella enterica,2018,Nigeria: Jos,Hatchery staff hands,SAMN37453007,PRJNA1018843,cefotaxime,susceptible
+GCA_037450715.1,PDT002120827.1,Salmonella enterica,2018,Nigeria: Jos,Hatchery staff hands,SAMN37453007,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450715.1,PDT002120827.1,Salmonella enterica,2018,Nigeria: Jos,Hatchery staff hands,SAMN37453007,PRJNA1018843,meropenem,susceptible
+GCA_048586025.1,PDT002674677.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204772,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586025.1,PDT002674677.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204772,PRJNA1156689,meropenem,susceptible
+GCA_043860055.1,PDT002391490.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765525,PRJNA1160997,cefotaxime,resistant
+GCA_043860055.1,PDT002391490.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765525,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860055.1,PDT002391490.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765525,PRJNA1160997,meropenem,intermediate
+GCA_060271755.1,PDT003339992.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434771,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271755.1,PDT003339992.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434771,PRJNA1322038,meropenem,susceptible
+GCA_043861575.1,PDT002391480.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765534,PRJNA1160997,cefotaxime,resistant
+GCA_043861575.1,PDT002391480.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765534,PRJNA1160997,ciprofloxacin,resistant
+GCA_043861575.1,PDT002391480.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765534,PRJNA1160997,meropenem,intermediate
+GCA_060272515.1,PDT003340030.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434733,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272515.1,PDT003340030.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434733,PRJNA1322038,meropenem,resistant
+GCA_043863495.1,PDT002391455.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765556,PRJNA1160997,cefotaxime,resistant
+GCA_043863495.1,PDT002391455.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765556,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863495.1,PDT002391455.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765556,PRJNA1160997,meropenem,resistant
+GCA_043905165.1,PDT002391442.1,Klebsiella pneumoniae,2019,Tunisia: Sfax,blood,SAMN43765568,PRJNA1160997,cefotaxime,resistant
+GCA_043905165.1,PDT002391442.1,Klebsiella pneumoniae,2019,Tunisia: Sfax,blood,SAMN43765568,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905165.1,PDT002391442.1,Klebsiella pneumoniae,2019,Tunisia: Sfax,blood,SAMN43765568,PRJNA1160997,meropenem,resistant
+GCA_043905665.1,PDT002391420.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765588,PRJNA1160997,cefotaxime,resistant
+GCA_043905665.1,PDT002391420.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765588,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905665.1,PDT002391420.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765588,PRJNA1160997,meropenem,resistant
+GCA_060271455.1,PDT003339977.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434786,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271455.1,PDT003339977.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434786,PRJNA1322038,meropenem,susceptible
+GCA_043863145.1,PDT002391470.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765543,PRJNA1160997,cefotaxime,resistant
+GCA_043863145.1,PDT002391470.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765543,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863145.1,PDT002391470.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765543,PRJNA1160997,meropenem,resistant
+GCA_043858235.1,PDT002391511.1,Klebsiella pneumoniae,2009,Tunisia: Sfax,blood,SAMN43765497,PRJNA1160997,cefotaxime,resistant
+GCA_043858235.1,PDT002391511.1,Klebsiella pneumoniae,2009,Tunisia: Sfax,blood,SAMN43765497,PRJNA1160997,ciprofloxacin,resistant
+GCA_043858235.1,PDT002391511.1,Klebsiella pneumoniae,2009,Tunisia: Sfax,blood,SAMN43765497,PRJNA1160997,meropenem,susceptible
+GCA_060271975.1,PDT003340003.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434760,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271975.1,PDT003340003.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434760,PRJNA1322038,meropenem,resistant
+GCA_060272365.1,PDT003340023.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434741,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272365.1,PDT003340023.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434741,PRJNA1322038,meropenem,resistant
+GCA_043859635.1,PDT002391500.1,Klebsiella pneumoniae,2009,Tunisia: Sfax,blood,SAMN43765498,PRJNA1160997,cefotaxime,resistant
+GCA_043859635.1,PDT002391500.1,Klebsiella pneumoniae,2009,Tunisia: Sfax,blood,SAMN43765498,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859635.1,PDT002391500.1,Klebsiella pneumoniae,2009,Tunisia: Sfax,blood,SAMN43765498,PRJNA1160997,meropenem,susceptible
+GCA_043863085.1,PDT002391476.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765537,PRJNA1160997,cefotaxime,resistant
+GCA_043863085.1,PDT002391476.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765537,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863085.1,PDT002391476.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765537,PRJNA1160997,meropenem,intermediate
+GCA_060271715.1,PDT003339990.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434772,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271715.1,PDT003339990.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434772,PRJNA1322038,meropenem,susceptible
+GCA_060272295.1,PDT003340019.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434743,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272295.1,PDT003340019.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434743,PRJNA1322038,meropenem,resistant
+GCA_060271055.1,PDT003339958.1,Klebsiella pneumoniae,2022-03-04,Zambia,hospital,SAMN51434805,PRJNA1322038,ciprofloxacin,intermediate
+GCA_060271055.1,PDT003339958.1,Klebsiella pneumoniae,2022-03-04,Zambia,hospital,SAMN51434805,PRJNA1322038,meropenem,susceptible
+GCA_060271995.1,PDT003340004.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434759,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271995.1,PDT003340004.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434759,PRJNA1322038,meropenem,resistant
+GCA_060294565.1,PDT003341689.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434558,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060294565.1,PDT003341689.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434558,PRJNA1322038,meropenem,susceptible
+GCA_043860255.1,PDT002391486.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765528,PRJNA1160997,cefotaxime,resistant
+GCA_043860255.1,PDT002391486.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765528,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860255.1,PDT002391486.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765528,PRJNA1160997,meropenem,resistant
+GCA_008704055.1,PDT000595118.1,Klebsiella pneumoniae,2018,South Africa: Gauteng,urine,SAMN12738928,PRJNA565241,meropenem,resistant
+GCA_020552715.1,PDT001161721.1,Klebsiella pneumoniae,2021-01-26,South Africa: Pretoria,rectal swab of pregnant women,SAMN22169094,PRJNA769740,meropenem,resistant
+GCA_060272415.1,PDT003340026.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434737,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272415.1,PDT003340026.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434737,PRJNA1322038,meropenem,resistant
+GCA_060269375.1,PDT003339952.1,Klebsiella pneumoniae,2019-12-31,South Africa,hospital,SAMN51434898,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060269375.1,PDT003339952.1,Klebsiella pneumoniae,2019-12-31,South Africa,hospital,SAMN51434898,PRJNA1322038,meropenem,susceptible
+GCA_043905525.1,PDT002391423.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765505,PRJNA1160997,cefotaxime,resistant
+GCA_043905525.1,PDT002391423.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765505,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905525.1,PDT002391423.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765505,PRJNA1160997,meropenem,susceptible
+GCA_060272315.1,PDT003340020.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434744,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272315.1,PDT003340020.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434744,PRJNA1322038,meropenem,resistant
+GCA_060272575.1,PDT003340034.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434730,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272575.1,PDT003340034.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434730,PRJNA1322038,meropenem,resistant
+GCA_060272545.1,PDT003340032.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434731,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272545.1,PDT003340032.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434731,PRJNA1322038,meropenem,resistant
+GCA_037450425.1,PDT002120821.1,Salmonella enterica,2018,Nigeria: Jos,Egg crate,SAMN37453013,PRJNA1018843,cefotaxime,susceptible
+GCA_037450425.1,PDT002120821.1,Salmonella enterica,2018,Nigeria: Jos,Egg crate,SAMN37453013,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450425.1,PDT002120821.1,Salmonella enterica,2018,Nigeria: Jos,Egg crate,SAMN37453013,PRJNA1018843,meropenem,susceptible
+GCA_043859615.1,PDT002391502.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765514,PRJNA1160997,cefotaxime,resistant
+GCA_043859615.1,PDT002391502.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765514,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859615.1,PDT002391502.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765514,PRJNA1160997,meropenem,resistant
+GCA_043904745.1,PDT002391456.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765502,PRJNA1160997,cefotaxime,resistant
+GCA_043904745.1,PDT002391456.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765502,PRJNA1160997,ciprofloxacin,resistant
+GCA_043904745.1,PDT002391456.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765502,PRJNA1160997,meropenem,resistant
+GCA_060271155.1,PDT003339962.1,Klebsiella pneumoniae,2022-05-24,Zambia,hospital,SAMN51434801,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271155.1,PDT003339962.1,Klebsiella pneumoniae,2022-05-24,Zambia,hospital,SAMN51434801,PRJNA1322038,meropenem,susceptible
+GCA_048586165.1,PDT002674868.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204768,PRJNA1156689,ciprofloxacin,resistant
+GCA_048586165.1,PDT002674868.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204768,PRJNA1156689,meropenem,susceptible
+GCA_060272485.1,PDT003340029.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434734,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272485.1,PDT003340029.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434734,PRJNA1322038,meropenem,resistant
+GCA_043859365.1,PDT002391504.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765512,PRJNA1160997,cefotaxime,resistant
+GCA_043859365.1,PDT002391504.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765512,PRJNA1160997,ciprofloxacin,susceptible
+GCA_043859365.1,PDT002391504.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765512,PRJNA1160997,meropenem,susceptible
+GCA_043860435.1,PDT002391483.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765531,PRJNA1160997,cefotaxime,resistant
+GCA_043860435.1,PDT002391483.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765531,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860435.1,PDT002391483.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765531,PRJNA1160997,meropenem,resistant
+GCA_043863205.1,PDT002391467.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765501,PRJNA1160997,cefotaxime,susceptible
+GCA_043863205.1,PDT002391467.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765501,PRJNA1160997,meropenem,susceptible
+GCA_060270895.1,PDT003340197.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434817,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270895.1,PDT003340197.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434817,PRJNA1322038,meropenem,resistant
+GCA_043859795.1,PDT002391496.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765519,PRJNA1160997,cefotaxime,resistant
+GCA_043859795.1,PDT002391496.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765519,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859795.1,PDT002391496.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765519,PRJNA1160997,meropenem,resistant
+GCA_060268635.1,PDT003340151.1,Pseudomonas aeruginosa,2019-12-31,Nigeria,hospital,SAMN51434936,PRJNA1322038,ciprofloxacin,resistant
+GCA_060268635.1,PDT003340151.1,Pseudomonas aeruginosa,2019-12-31,Nigeria,hospital,SAMN51434936,PRJNA1322038,meropenem,resistant
+GCA_060270715.1,PDT003340187.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434826,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060270715.1,PDT003340187.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434826,PRJNA1322038,meropenem,susceptible
+GCA_060270475.1,PDT003340175.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434838,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270475.1,PDT003340175.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434838,PRJNA1322038,meropenem,resistant
+GCA_048589425.1,PDT002674939.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204686,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048589425.1,PDT002674939.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204686,PRJNA1156689,meropenem,susceptible
+GCA_060271335.1,PDT003339971.1,Klebsiella pneumoniae,2022-02-22,Zambia,hospital,SAMN51434792,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271335.1,PDT003339971.1,Klebsiella pneumoniae,2022-02-22,Zambia,hospital,SAMN51434792,PRJNA1322038,meropenem,susceptible
+GCA_037450355.1,PDT002120818.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453015,PRJNA1018843,cefotaxime,susceptible
+GCA_037450355.1,PDT002120818.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453015,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450355.1,PDT002120818.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453015,PRJNA1018843,meropenem,susceptible
+GCA_043904865.1,PDT002391445.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765503,PRJNA1160997,cefotaxime,resistant
+GCA_043904865.1,PDT002391445.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765503,PRJNA1160997,ciprofloxacin,resistant
+GCA_043904865.1,PDT002391445.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765503,PRJNA1160997,meropenem,susceptible
+GCA_060271415.1,PDT003339975.1,Klebsiella pneumoniae,2022-04-01,Zambia,hospital,SAMN51434788,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271415.1,PDT003339975.1,Klebsiella pneumoniae,2022-04-01,Zambia,hospital,SAMN51434788,PRJNA1322038,meropenem,resistant
+GCA_060270515.1,PDT003340177.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434836,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270515.1,PDT003340177.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434836,PRJNA1322038,meropenem,resistant
+GCA_043905445.1,PDT002391430.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765579,PRJNA1160997,cefotaxime,resistant
+GCA_043905445.1,PDT002391430.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765579,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905445.1,PDT002391430.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765579,PRJNA1160997,meropenem,resistant
+GCA_048589765.1,PDT002674947.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204667,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048589765.1,PDT002674947.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204667,PRJNA1156689,meropenem,susceptible
+GCA_060271695.1,PDT003339989.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434774,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271695.1,PDT003339989.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434774,PRJNA1322038,meropenem,susceptible
+GCA_060272105.1,PDT003340010.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434754,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272105.1,PDT003340010.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434754,PRJNA1322038,meropenem,resistant
+GCA_048589945.1,PDT002674954.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204659,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048589945.1,PDT002674954.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204659,PRJNA1156689,meropenem,susceptible
+GCA_043859285.1,PDT002391506.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765510,PRJNA1160997,cefotaxime,resistant
+GCA_043859285.1,PDT002391506.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765510,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859285.1,PDT002391506.1,Klebsiella pneumoniae,2012,Tunisia: Sfax,blood,SAMN43765510,PRJNA1160997,meropenem,resistant
+GCA_060271875.1,PDT003339998.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434765,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271875.1,PDT003339998.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434765,PRJNA1322038,meropenem,susceptible
+GCA_060299875.1,PDT003341832.1,Pseudomonas aeruginosa,2019-12-31,Kenya,hospital,SAMN51434932,PRJNA1322038,ciprofloxacin,resistant
+GCA_060299875.1,PDT003341832.1,Pseudomonas aeruginosa,2019-12-31,Kenya,hospital,SAMN51434932,PRJNA1322038,meropenem,resistant
+GCA_048589185.1,PDT002674932.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204698,PRJNA1156689,ciprofloxacin,resistant
+GCA_048589185.1,PDT002674932.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204698,PRJNA1156689,meropenem,susceptible
+GCA_060271485.1,PDT003339978.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434784,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271485.1,PDT003339978.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434784,PRJNA1322038,meropenem,susceptible
+GCA_060294585.1,PDT003341690.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434556,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060294585.1,PDT003341690.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434556,PRJNA1322038,meropenem,susceptible
+GCA_048586005.1,PDT002674676.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204773,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586005.1,PDT002674676.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204773,PRJNA1156689,meropenem,susceptible
+GCA_043859295.1,PDT002391508.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765508,PRJNA1160997,cefotaxime,intermediate
+GCA_043859295.1,PDT002391508.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765508,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859295.1,PDT002391508.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765508,PRJNA1160997,meropenem,susceptible
+GCA_048589625.1,PDT002674946.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204673,PRJNA1156689,ciprofloxacin,resistant
+GCA_048589625.1,PDT002674946.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204673,PRJNA1156689,meropenem,susceptible
+GCA_043859655.1,PDT002391499.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765516,PRJNA1160997,cefotaxime,resistant
+GCA_043859655.1,PDT002391499.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765516,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859655.1,PDT002391499.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765516,PRJNA1160997,meropenem,resistant
+GCA_043861595.1,PDT002391478.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765500,PRJNA1160997,cefotaxime,intermediate
+GCA_043861595.1,PDT002391478.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765500,PRJNA1160997,meropenem,susceptible
+GCA_060271215.1,PDT003339965.1,Klebsiella pneumoniae,2022-03-17,Zambia,hospital,SAMN51434798,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271215.1,PDT003339965.1,Klebsiella pneumoniae,2022-03-17,Zambia,hospital,SAMN51434798,PRJNA1322038,meropenem,susceptible
+GCA_060272185.1,PDT003340013.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434749,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272185.1,PDT003340013.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434749,PRJNA1322038,meropenem,resistant
+GCA_060270855.1,PDT003340194.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434819,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270855.1,PDT003340194.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434819,PRJNA1322038,meropenem,resistant
+GCA_060268755.1,PDT003340157.1,Pseudomonas aeruginosa,2019-12-31,Tunisia,hospital,SAMN51434929,PRJNA1322038,ciprofloxacin,resistant
+GCA_060268755.1,PDT003340157.1,Pseudomonas aeruginosa,2019-12-31,Tunisia,hospital,SAMN51434929,PRJNA1322038,meropenem,resistant
+GCA_060272155.1,PDT003340012.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434751,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272155.1,PDT003340012.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434751,PRJNA1322038,meropenem,resistant
+GCA_060298595.1,PDT003341517.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434389,PRJNA1322038,ciprofloxacin,resistant
+GCA_060298595.1,PDT003341517.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434389,PRJNA1322038,meropenem,resistant
+GCA_048585905.1,PDT002674671.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204775,PRJNA1156689,ciprofloxacin,resistant
+GCA_048585905.1,PDT002674671.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204775,PRJNA1156689,meropenem,susceptible
+GCA_060271305.1,PDT003339969.1,Klebsiella pneumoniae,2022-01-28,Zambia,hospital,SAMN51434793,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271305.1,PDT003339969.1,Klebsiella pneumoniae,2022-01-28,Zambia,hospital,SAMN51434793,PRJNA1322038,meropenem,resistant
+GCA_060271115.1,PDT003339960.1,Klebsiella pneumoniae,2022-05-31,Zambia,hospital,SAMN51434802,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271115.1,PDT003339960.1,Klebsiella pneumoniae,2022-05-31,Zambia,hospital,SAMN51434802,PRJNA1322038,meropenem,susceptible
+GCA_037450595.1,PDT002120824.1,Salmonella enterica,2018,Nigeria: Jos,Hatcher debri,SAMN37453010,PRJNA1018843,cefotaxime,susceptible
+GCA_037450595.1,PDT002120824.1,Salmonella enterica,2018,Nigeria: Jos,Hatcher debri,SAMN37453010,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450595.1,PDT002120824.1,Salmonella enterica,2018,Nigeria: Jos,Hatcher debri,SAMN37453010,PRJNA1018843,meropenem,susceptible
+GCA_060269875.1,PDT003339938.1,Acinetobacter baumannii,2019-12-31,Morocco,hospital,SAMN51434868,PRJNA1322038,ciprofloxacin,resistant
+GCA_060269875.1,PDT003339938.1,Acinetobacter baumannii,2019-12-31,Morocco,hospital,SAMN51434868,PRJNA1322038,meropenem,resistant
+GCA_060271525.1,PDT003339980.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434781,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271525.1,PDT003339980.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434781,PRJNA1322038,meropenem,susceptible
+GCA_019927405.2,PDT001128397.3,Klebsiella pneumoniae,2019-03-26,Kenya: Nairobi,wound,SAMN18874770,PRJNA717739,cefotaxime,resistant
+GCA_019927405.2,PDT001128397.3,Klebsiella pneumoniae,2019-03-26,Kenya: Nairobi,wound,SAMN18874770,PRJNA717739,ciprofloxacin,susceptible
+GCA_019927405.2,PDT001128397.3,Klebsiella pneumoniae,2019-03-26,Kenya: Nairobi,wound,SAMN18874770,PRJNA717739,meropenem,susceptible
+GCA_060271395.1,PDT003339974.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434789,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271395.1,PDT003339974.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434789,PRJNA1322038,meropenem,susceptible
+GCA_060271355.1,PDT003339972.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434790,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271355.1,PDT003339972.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434790,PRJNA1322038,meropenem,susceptible
+GCA_060271835.1,PDT003339996.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434767,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271835.1,PDT003339996.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434767,PRJNA1322038,meropenem,susceptible
+GCA_060270815.1,PDT003340192.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434821,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060270815.1,PDT003340192.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434821,PRJNA1322038,meropenem,susceptible
+GCA_060270495.1,PDT003340176.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434837,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270495.1,PDT003340176.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434837,PRJNA1322038,meropenem,resistant
+GCA_048586965.1,PDT002674919.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204724,PRJNA1156689,ciprofloxacin,resistant
+GCA_048586965.1,PDT002674919.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204724,PRJNA1156689,meropenem,susceptible
+GCA_060271595.1,PDT003339984.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434779,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271595.1,PDT003339984.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434779,PRJNA1322038,meropenem,susceptible
+GCA_060271915.1,PDT003340000.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434763,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271915.1,PDT003340000.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434763,PRJNA1322038,meropenem,resistant
+GCA_060270655.1,PDT003340184.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434829,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270655.1,PDT003340184.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434829,PRJNA1322038,meropenem,resistant
+GCA_060270455.1,PDT003340174.1,Pseudomonas aeruginosa,2022-04-14,Zambia,hospital,SAMN51434839,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060270455.1,PDT003340174.1,Pseudomonas aeruginosa,2022-04-14,Zambia,hospital,SAMN51434839,PRJNA1322038,meropenem,susceptible
+GCA_043859835.1,PDT002391495.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765520,PRJNA1160997,cefotaxime,resistant
+GCA_043859835.1,PDT002391495.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765520,PRJNA1160997,ciprofloxacin,resistant
+GCA_043859835.1,PDT002391495.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765520,PRJNA1160997,meropenem,susceptible
+GCA_043860075.1,PDT002391489.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765499,PRJNA1160997,cefotaxime,resistant
+GCA_043860075.1,PDT002391489.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765499,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860075.1,PDT002391489.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765499,PRJNA1160997,meropenem,susceptible
+GCA_043863305.1,PDT002391461.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765551,PRJNA1160997,cefotaxime,resistant
+GCA_043863305.1,PDT002391461.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765551,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863305.1,PDT002391461.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765551,PRJNA1160997,meropenem,resistant
+GCA_048587265.1,PDT002674921.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204710,PRJNA1156689,ciprofloxacin,resistant
+GCA_048587265.1,PDT002674921.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204710,PRJNA1156689,meropenem,susceptible
+GCA_060272245.1,PDT003340017.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434746,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272245.1,PDT003340017.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434746,PRJNA1322038,meropenem,resistant
+GCA_048586145.1,PDT002674867.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204767,PRJNA1156689,ciprofloxacin,intermediate
+GCA_048586145.1,PDT002674867.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204767,PRJNA1156689,meropenem,susceptible
+GCA_060271235.1,PDT003339966.1,Klebsiella pneumoniae,2022-02-23,Zambia,hospital,SAMN51434797,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271235.1,PDT003339966.1,Klebsiella pneumoniae,2022-02-23,Zambia,hospital,SAMN51434797,PRJNA1322038,meropenem,susceptible
+GCA_060271515.1,PDT003339981.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434783,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060271515.1,PDT003339981.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434783,PRJNA1322038,meropenem,susceptible
+GCA_048587115.1,PDT002674913.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204716,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587115.1,PDT002674913.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204716,PRJNA1156689,meropenem,susceptible
+GCA_060271615.1,PDT003339985.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434778,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271615.1,PDT003339985.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434778,PRJNA1322038,meropenem,susceptible
+GCA_008704215.1,PDT000595125.1,Klebsiella pneumoniae,2018,South Africa: Gauteng,Pus swab,SAMN12738923,PRJNA565241,meropenem,resistant
+GCA_060270675.1,PDT003340185.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434828,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270675.1,PDT003340185.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434828,PRJNA1322038,meropenem,resistant
+GCA_048587195.1,PDT002674917.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204714,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587195.1,PDT002674917.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204714,PRJNA1156689,meropenem,susceptible
+GCA_043863165.1,PDT002391469.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765544,PRJNA1160997,cefotaxime,resistant
+GCA_043863165.1,PDT002391469.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765544,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863165.1,PDT002391469.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765544,PRJNA1160997,meropenem,resistant
+GCA_060271375.1,PDT003339973.1,Klebsiella pneumoniae,2022-06-10,Zambia,hospital,SAMN51434791,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271375.1,PDT003339973.1,Klebsiella pneumoniae,2022-06-10,Zambia,hospital,SAMN51434791,PRJNA1322038,meropenem,susceptible
+GCA_060271255.1,PDT003339967.1,Klebsiella pneumoniae,2022-07-20,Zambia,hospital,SAMN51434796,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271255.1,PDT003339967.1,Klebsiella pneumoniae,2022-07-20,Zambia,hospital,SAMN51434796,PRJNA1322038,meropenem,susceptible
+GCA_060270695.1,PDT003340186.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434827,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270695.1,PDT003340186.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434827,PRJNA1322038,meropenem,intermediate
+GCA_060056785.1,PDT003330401.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434395,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060056785.1,PDT003330401.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434395,PRJNA1322038,meropenem,susceptible
+GCA_043904825.1,PDT002391447.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765564,PRJNA1160997,cefotaxime,resistant
+GCA_043904825.1,PDT002391447.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765564,PRJNA1160997,ciprofloxacin,resistant
+GCA_043904825.1,PDT002391447.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765564,PRJNA1160997,meropenem,resistant
+GCA_043863265.1,PDT002391464.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765548,PRJNA1160997,cefotaxime,resistant
+GCA_043863265.1,PDT002391464.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765548,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863265.1,PDT002391464.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765548,PRJNA1160997,meropenem,intermediate
+GCA_043859995.1,PDT002391493.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765522,PRJNA1160997,cefotaxime,susceptible
+GCA_043859995.1,PDT002391493.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765522,PRJNA1160997,ciprofloxacin,susceptible
+GCA_043859995.1,PDT002391493.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765522,PRJNA1160997,meropenem,susceptible
+GCA_060271185.1,PDT003339964.1,Klebsiella pneumoniae,2022-05-18,Zambia,hospital,SAMN51434799,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271185.1,PDT003339964.1,Klebsiella pneumoniae,2022-05-18,Zambia,hospital,SAMN51434799,PRJNA1322038,meropenem,susceptible
+GCA_037450395.1,PDT002120820.1,Salmonella enterica,2018,Nigeria: Jos,Dead chick,SAMN37453014,PRJNA1018843,cefotaxime,susceptible
+GCA_037450395.1,PDT002120820.1,Salmonella enterica,2018,Nigeria: Jos,Dead chick,SAMN37453014,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450395.1,PDT002120820.1,Salmonella enterica,2018,Nigeria: Jos,Dead chick,SAMN37453014,PRJNA1018843,meropenem,susceptible
+GCA_060271475.1,PDT003339979.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434785,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271475.1,PDT003339979.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434785,PRJNA1322038,meropenem,susceptible
+GCA_048586775.1,PDT002674899.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204734,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586775.1,PDT002674899.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204734,PRJNA1156689,meropenem,susceptible
+GCA_060271175.1,PDT003339963.1,Klebsiella pneumoniae,2022-05-17,Zambia,hospital,SAMN51434800,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271175.1,PDT003339963.1,Klebsiella pneumoniae,2022-05-17,Zambia,hospital,SAMN51434800,PRJNA1322038,meropenem,susceptible
+GCA_024580135.1,PDT001381285.1,Klebsiella pneumoniae,2019-07-11,South Africa: Pretoria,pus aspirate,SAMN29928034,PRJNA861833,cefotaxime,resistant
+GCA_024580135.1,PDT001381285.1,Klebsiella pneumoniae,2019-07-11,South Africa: Pretoria,pus aspirate,SAMN29928034,PRJNA861833,ciprofloxacin,resistant
+GCA_024580135.1,PDT001381285.1,Klebsiella pneumoniae,2019-07-11,South Africa: Pretoria,pus aspirate,SAMN29928034,PRJNA861833,meropenem,resistant
+GCA_037450375.1,PDT002120819.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453016,PRJNA1018843,cefotaxime,susceptible
+GCA_037450375.1,PDT002120819.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453016,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450375.1,PDT002120819.1,Salmonella enterica,2018,Nigeria: Jos,Dead-in-shell embryo,SAMN37453016,PRJNA1018843,meropenem,susceptible
+GCA_060271095.1,PDT003339959.1,Klebsiella pneumoniae,2022-07-22,Zambia,hospital,SAMN51434804,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271095.1,PDT003339959.1,Klebsiella pneumoniae,2022-07-22,Zambia,hospital,SAMN51434804,PRJNA1322038,meropenem,resistant
+GCA_060272175.1,PDT003340014.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434750,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272175.1,PDT003340014.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434750,PRJNA1322038,meropenem,resistant
+GCA_060272455.1,PDT003340027.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434736,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272455.1,PDT003340027.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434736,PRJNA1322038,meropenem,susceptible
+GCA_060271655.1,PDT003339987.1,Klebsiella pneumoniae,2022-04-01,Zambia,hospital,SAMN51434776,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271655.1,PDT003339987.1,Klebsiella pneumoniae,2022-04-01,Zambia,hospital,SAMN51434776,PRJNA1322038,meropenem,resistant
+GCA_037450525.1,PDT002120823.1,Salmonella enterica,2018,Nigeria: Jos,Dust from door and wall surfaces,SAMN37453012,PRJNA1018843,cefotaxime,susceptible
+GCA_037450525.1,PDT002120823.1,Salmonella enterica,2018,Nigeria: Jos,Dust from door and wall surfaces,SAMN37453012,PRJNA1018843,ciprofloxacin,susceptible
+GCA_037450525.1,PDT002120823.1,Salmonella enterica,2018,Nigeria: Jos,Dust from door and wall surfaces,SAMN37453012,PRJNA1018843,meropenem,susceptible
+GCA_043905465.1,PDT002391427.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765582,PRJNA1160997,cefotaxime,resistant
+GCA_043905465.1,PDT002391427.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765582,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905465.1,PDT002391427.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765582,PRJNA1160997,meropenem,resistant
+GCA_043858445.1,PDT002391509.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765507,PRJNA1160997,cefotaxime,resistant
+GCA_043858445.1,PDT002391509.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765507,PRJNA1160997,ciprofloxacin,resistant
+GCA_043858445.1,PDT002391509.1,Klebsiella pneumoniae,2011,Tunisia: Sfax,blood,SAMN43765507,PRJNA1160997,meropenem,resistant
+GCA_060268765.1,PDT003340158.1,Pseudomonas aeruginosa,2019-12-31,Tunisia,hospital,SAMN51434928,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060268765.1,PDT003340158.1,Pseudomonas aeruginosa,2019-12-31,Tunisia,hospital,SAMN51434928,PRJNA1322038,meropenem,susceptible
+GCA_060272095.1,PDT003340009.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434753,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272095.1,PDT003340009.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434753,PRJNA1322038,meropenem,resistant
+GCA_024580225.1,PDT001381288.1,Klebsiella pneumoniae,2019-01-27,South Africa: Pretoria,urine,SAMN29928033,PRJNA861833,cefotaxime,resistant
+GCA_024580225.1,PDT001381288.1,Klebsiella pneumoniae,2019-01-27,South Africa: Pretoria,urine,SAMN29928033,PRJNA861833,ciprofloxacin,resistant
+GCA_024580225.1,PDT001381288.1,Klebsiella pneumoniae,2019-01-27,South Africa: Pretoria,urine,SAMN29928033,PRJNA861833,meropenem,susceptible
+GCA_048589345.1,PDT002674938.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204690,PRJNA1156689,ciprofloxacin,resistant
+GCA_048589345.1,PDT002674938.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204690,PRJNA1156689,meropenem,resistant
+GCA_060270935.1,PDT003340198.1,Pseudomonas aeruginosa,2022-12-31,Egypt,hospital,SAMN51434815,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270935.1,PDT003340198.1,Pseudomonas aeruginosa,2022-12-31,Egypt,hospital,SAMN51434815,PRJNA1322038,meropenem,intermediate
+GCA_043905565.1,PDT002391426.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765583,PRJNA1160997,cefotaxime,resistant
+GCA_043905565.1,PDT002391426.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765583,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905565.1,PDT002391426.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765583,PRJNA1160997,meropenem,intermediate
+GCA_043863045.1,PDT002391473.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765540,PRJNA1160997,cefotaxime,resistant
+GCA_043863045.1,PDT002391473.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765540,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863045.1,PDT002391473.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765540,PRJNA1160997,meropenem,intermediate
+GCA_043860395.1,PDT002391485.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765529,PRJNA1160997,cefotaxime,resistant
+GCA_043860395.1,PDT002391485.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765529,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860395.1,PDT002391485.1,Klebsiella pneumoniae,2014,Tunisia: Sfax,blood,SAMN43765529,PRJNA1160997,meropenem,intermediate
+GCA_043905405.1,PDT002391429.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765580,PRJNA1160997,cefotaxime,resistant
+GCA_043905405.1,PDT002391429.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765580,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905405.1,PDT002391429.1,Klebsiella pneumoniae,2021,Tunisia: Sfax,blood,SAMN43765580,PRJNA1160997,meropenem,resistant
+GCA_060272235.1,PDT003340016.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434747,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272235.1,PDT003340016.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434747,PRJNA1322038,meropenem,resistant
+GCA_048589205.1,PDT002674933.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204696,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048589205.1,PDT002674933.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204696,PRJNA1156689,meropenem,susceptible
+GCA_043905285.1,PDT002391435.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765575,PRJNA1160997,cefotaxime,resistant
+GCA_043905285.1,PDT002391435.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765575,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905285.1,PDT002391435.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765575,PRJNA1160997,meropenem,susceptible
+GCA_060268965.1,PDT003340168.1,Pseudomonas aeruginosa,2019-12-31,Morocco,hospital,SAMN51434919,PRJNA1322038,ciprofloxacin,resistant
+GCA_060268965.1,PDT003340168.1,Pseudomonas aeruginosa,2019-12-31,Morocco,hospital,SAMN51434919,PRJNA1322038,meropenem,susceptible
+GCA_060270875.1,PDT003340195.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434818,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060270875.1,PDT003340195.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434818,PRJNA1322038,meropenem,susceptible
+GCA_060298615.1,PDT003341518.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434388,PRJNA1322038,ciprofloxacin,resistant
+GCA_060298615.1,PDT003341518.1,Acinetobacter baumannii,2022-12-31,Nigeria,hospital,SAMN51434388,PRJNA1322038,meropenem,intermediate
+GCA_043863535.1,PDT002391451.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765560,PRJNA1160997,cefotaxime,resistant
+GCA_043863535.1,PDT002391451.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765560,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863535.1,PDT002391451.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765560,PRJNA1160997,meropenem,intermediate
+GCA_060270575.1,PDT003340180.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434833,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270575.1,PDT003340180.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434833,PRJNA1322038,meropenem,resistant
+GCA_048589525.1,PDT002676300.1,Salmonella enterica,,Nigeria,,SAMN45204678,PRJNA1156689,ciprofloxacin,intermediate
+GCA_048589525.1,PDT002676300.1,Salmonella enterica,,Nigeria,,SAMN45204678,PRJNA1156689,meropenem,susceptible
+GCA_043905485.1,PDT002391425.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765584,PRJNA1160997,cefotaxime,resistant
+GCA_043905485.1,PDT002391425.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765584,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905485.1,PDT002391425.1,Klebsiella pneumoniae,2022,Tunisia: Sfax,blood,SAMN43765584,PRJNA1160997,meropenem,resistant
+GCA_060272055.1,PDT003340007.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434756,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272055.1,PDT003340007.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434756,PRJNA1322038,meropenem,resistant
+GCA_060272015.1,PDT003340005.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434758,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272015.1,PDT003340005.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434758,PRJNA1322038,meropenem,resistant
+GCA_008704145.1,PDT000595123.1,Klebsiella pneumoniae,2018,South Africa: Gauteng,Catheter tip,SAMN12738925,PRJNA565241,meropenem,intermediate
+GCA_060270835.1,PDT003340193.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434820,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270835.1,PDT003340193.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434820,PRJNA1322038,meropenem,resistant
+GCA_043859855.1,PDT002391494.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765521,PRJNA1160997,cefotaxime,resistant
+GCA_043859855.1,PDT002391494.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765521,PRJNA1160997,ciprofloxacin,susceptible
+GCA_043859855.1,PDT002391494.1,Klebsiella pneumoniae,2013,Tunisia: Sfax,blood,SAMN43765521,PRJNA1160997,meropenem,susceptible
+GCA_060269895.1,PDT003339939.1,Acinetobacter baumannii,2019-12-31,Morocco,hospital,SAMN51434867,PRJNA1322038,ciprofloxacin,resistant
+GCA_060269895.1,PDT003339939.1,Acinetobacter baumannii,2019-12-31,Morocco,hospital,SAMN51434867,PRJNA1322038,meropenem,resistant
+GCA_024580195.1,PDT001381286.1,Klebsiella pneumoniae,2019-09-26,South Africa: Pretoria,tracheal aspirate,SAMN29928037,PRJNA861833,cefotaxime,resistant
+GCA_024580195.1,PDT001381286.1,Klebsiella pneumoniae,2019-09-26,South Africa: Pretoria,tracheal aspirate,SAMN29928037,PRJNA861833,ciprofloxacin,resistant
+GCA_024580195.1,PDT001381286.1,Klebsiella pneumoniae,2019-09-26,South Africa: Pretoria,tracheal aspirate,SAMN29928037,PRJNA861833,meropenem,resistant
+GCA_048589325.1,PDT002674937.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204689,PRJNA1156689,ciprofloxacin,resistant
+GCA_048589325.1,PDT002674937.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204689,PRJNA1156689,meropenem,susceptible
+GCA_060270755.1,PDT003340189.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434824,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270755.1,PDT003340189.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434824,PRJNA1322038,meropenem,intermediate
+GCA_060298565.1,PDT003341516.1,Acinetobacter baumannii,2022-07-03,Zambia,hospital,SAMN51434391,PRJNA1322038,ciprofloxacin,susceptible
+GCA_060298565.1,PDT003341516.1,Acinetobacter baumannii,2022-07-03,Zambia,hospital,SAMN51434391,PRJNA1322038,meropenem,susceptible
+GCA_043863475.1,PDT002391453.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765558,PRJNA1160997,cefotaxime,resistant
+GCA_043863475.1,PDT002391453.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765558,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863475.1,PDT002391453.1,Klebsiella pneumoniae,2018,Tunisia: Sfax,blood,SAMN43765558,PRJNA1160997,meropenem,resistant
+GCA_060271275.1,PDT003339968.1,Klebsiella pneumoniae,2022-05-13,Zambia,hospital,SAMN51434794,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271275.1,PDT003339968.1,Klebsiella pneumoniae,2022-05-13,Zambia,hospital,SAMN51434794,PRJNA1322038,meropenem,susceptible
+GCA_060272075.1,PDT003340008.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434755,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272075.1,PDT003340008.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434755,PRJNA1322038,meropenem,resistant
+GCA_048585985.1,PDT002674675.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204774,PRJNA1156689,ciprofloxacin,resistant
+GCA_048585985.1,PDT002674675.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204774,PRJNA1156689,meropenem,susceptible
+GCA_043858345.1,PDT002391512.1,Klebsiella pneumoniae,2005,Tunisia: Sfax,blood,SAMN43765496,PRJNA1160997,cefotaxime,resistant
+GCA_043858345.1,PDT002391512.1,Klebsiella pneumoniae,2005,Tunisia: Sfax,blood,SAMN43765496,PRJNA1160997,ciprofloxacin,resistant
+GCA_043858345.1,PDT002391512.1,Klebsiella pneumoniae,2005,Tunisia: Sfax,blood,SAMN43765496,PRJNA1160997,meropenem,resistant
+GCA_060271725.1,PDT003339991.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434773,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271725.1,PDT003339991.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434773,PRJNA1322038,meropenem,susceptible
+GCA_060271785.1,PDT003339994.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434769,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271785.1,PDT003339994.1,Klebsiella pneumoniae,2022-04-13,Zambia,hospital,SAMN51434769,PRJNA1322038,meropenem,resistant
+GCA_060271435.1,PDT003339976.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434787,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271435.1,PDT003339976.1,Klebsiella pneumoniae,2022-04-14,Zambia,hospital,SAMN51434787,PRJNA1322038,meropenem,susceptible
+GCA_060272035.1,PDT003340006.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434757,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272035.1,PDT003340006.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434757,PRJNA1322038,meropenem,susceptible
+GCA_048586815.1,PDT002674902.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204730,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586815.1,PDT002674902.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204730,PRJNA1156689,meropenem,susceptible
+GCA_043905305.1,PDT002391434.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765504,PRJNA1160997,cefotaxime,resistant
+GCA_043905305.1,PDT002391434.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765504,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905305.1,PDT002391434.1,Klebsiella pneumoniae,2010,Tunisia: Sfax,blood,SAMN43765504,PRJNA1160997,meropenem,susceptible
+GCA_060272395.1,PDT003340024.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434739,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272395.1,PDT003340024.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434739,PRJNA1322038,meropenem,resistant
+GCA_060298635.1,PDT003341519.1,Acinetobacter baumannii,2022-12-31,Egypt,hospital,SAMN51434387,PRJNA1322038,ciprofloxacin,resistant
+GCA_060298635.1,PDT003341519.1,Acinetobacter baumannii,2022-12-31,Egypt,hospital,SAMN51434387,PRJNA1322038,meropenem,resistant
+GCA_043860455.1,PDT002391482.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765532,PRJNA1160997,cefotaxime,resistant
+GCA_043860455.1,PDT002391482.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765532,PRJNA1160997,ciprofloxacin,resistant
+GCA_043860455.1,PDT002391482.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765532,PRJNA1160997,meropenem,resistant
+GCA_048589085.1,PDT002674927.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204703,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048589085.1,PDT002674927.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204703,PRJNA1156689,meropenem,susceptible
+GCA_043863285.1,PDT002391463.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765549,PRJNA1160997,cefotaxime,resistant
+GCA_043863285.1,PDT002391463.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765549,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863285.1,PDT002391463.1,Klebsiella pneumoniae,2016,Tunisia: Sfax,blood,SAMN43765549,PRJNA1160997,meropenem,resistant
+GCA_043905245.1,PDT002391438.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765572,PRJNA1160997,cefotaxime,resistant
+GCA_043905245.1,PDT002391438.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765572,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905245.1,PDT002391438.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765572,PRJNA1160997,meropenem,resistant
+GCA_048589125.1,PDT002674929.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204702,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048589125.1,PDT002674929.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204702,PRJNA1156689,meropenem,susceptible
+GCA_048586905.1,PDT002674904.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204727,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586905.1,PDT002674904.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204727,PRJNA1156689,meropenem,susceptible
+GCA_043863105.1,PDT002391474.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765539,PRJNA1160997,cefotaxime,resistant
+GCA_043863105.1,PDT002391474.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765539,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863105.1,PDT002391474.1,Klebsiella pneumoniae,2015,Tunisia: Sfax,blood,SAMN43765539,PRJNA1160997,meropenem,resistant
+GCA_060270435.1,PDT003340173.1,Pseudomonas aeruginosa,2022-07-08,Zambia,hospital,SAMN51434840,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270435.1,PDT003340173.1,Pseudomonas aeruginosa,2022-07-08,Zambia,hospital,SAMN51434840,PRJNA1322038,meropenem,resistant
+GCA_060271855.1,PDT003339997.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434766,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271855.1,PDT003339997.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434766,PRJNA1322038,meropenem,intermediate
+GCA_048585885.1,PDT002674670.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204780,PRJNA1156689,ciprofloxacin,resistant
+GCA_048585885.1,PDT002674670.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204780,PRJNA1156689,meropenem,susceptible
+GCA_043863385.1,PDT002391459.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765553,PRJNA1160997,cefotaxime,resistant
+GCA_043863385.1,PDT002391459.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765553,PRJNA1160997,ciprofloxacin,resistant
+GCA_043863385.1,PDT002391459.1,Klebsiella pneumoniae,2017,Tunisia: Sfax,blood,SAMN43765553,PRJNA1160997,meropenem,resistant
+GCA_060272355.1,PDT003340022.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434740,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272355.1,PDT003340022.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434740,PRJNA1322038,meropenem,susceptible
+GCA_060270545.1,PDT003340179.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434834,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270545.1,PDT003340179.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434834,PRJNA1322038,meropenem,resistant
+GCA_048586975.1,PDT002674907.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204723,PRJNA1156689,ciprofloxacin,resistant
+GCA_048586975.1,PDT002674907.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204723,PRJNA1156689,meropenem,susceptible
+GCA_048587285.1,PDT002674922.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204708,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048587285.1,PDT002674922.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204708,PRJNA1156689,meropenem,susceptible
+GCA_019927425.2,PDT001128398.3,Klebsiella pneumoniae,2019-02-12,Kenya: Nairobi,wound,SAMN18874771,PRJNA717739,cefotaxime,susceptible
+GCA_019927425.2,PDT001128398.3,Klebsiella pneumoniae,2019-02-12,Kenya: Nairobi,wound,SAMN18874771,PRJNA717739,ciprofloxacin,susceptible
+GCA_019927425.2,PDT001128398.3,Klebsiella pneumoniae,2019-02-12,Kenya: Nairobi,wound,SAMN18874771,PRJNA717739,meropenem,susceptible
+GCA_019927625.2,PDT001128408.3,Klebsiella pneumoniae,2018-04-12,Kenya: Nairobi,Enviromental,SAMN18874760,PRJNA717739,cefotaxime,resistant
+GCA_019927625.2,PDT001128408.3,Klebsiella pneumoniae,2018-04-12,Kenya: Nairobi,Enviromental,SAMN18874760,PRJNA717739,ciprofloxacin,resistant
+GCA_019927625.2,PDT001128408.3,Klebsiella pneumoniae,2018-04-12,Kenya: Nairobi,Enviromental,SAMN18874760,PRJNA717739,meropenem,resistant
+GCA_060270015.1,PDT003339945.1,Acinetobacter baumannii,2019-12-31,South Africa,hospital,SAMN51434861,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270015.1,PDT003339945.1,Acinetobacter baumannii,2019-12-31,South Africa,hospital,SAMN51434861,PRJNA1322038,meropenem,resistant
+GCA_060272475.1,PDT003340028.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434735,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272475.1,PDT003340028.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434735,PRJNA1322038,meropenem,resistant
+GCA_060270735.1,PDT003340188.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434825,PRJNA1322038,ciprofloxacin,resistant
+GCA_060270735.1,PDT003340188.1,Pseudomonas aeruginosa,2022-12-31,Nigeria,hospital,SAMN51434825,PRJNA1322038,meropenem,resistant
+GCA_043905325.1,PDT002391436.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765574,PRJNA1160997,cefotaxime,resistant
+GCA_043905325.1,PDT002391436.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765574,PRJNA1160997,ciprofloxacin,resistant
+GCA_043905325.1,PDT002391436.1,Klebsiella pneumoniae,2020,Tunisia: Sfax,blood,SAMN43765574,PRJNA1160997,meropenem,resistant
+GCA_060272275.1,PDT003340018.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434745,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272275.1,PDT003340018.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434745,PRJNA1322038,meropenem,intermediate
+GCA_060271135.1,PDT003339961.1,Klebsiella pneumoniae,2022-07-01,Zambia,hospital,SAMN51434803,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271135.1,PDT003339961.1,Klebsiella pneumoniae,2022-07-01,Zambia,hospital,SAMN51434803,PRJNA1322038,meropenem,susceptible
+GCA_060271295.1,PDT003339970.1,Klebsiella pneumoniae,2022-07-20,Zambia,hospital,SAMN51434795,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271295.1,PDT003339970.1,Klebsiella pneumoniae,2022-07-20,Zambia,hospital,SAMN51434795,PRJNA1322038,meropenem,susceptible
+GCA_060272425.1,PDT003340025.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434738,PRJNA1322038,ciprofloxacin,resistant
+GCA_060272425.1,PDT003340025.1,Klebsiella pneumoniae,2022-12-31,Egypt,hospital,SAMN51434738,PRJNA1322038,meropenem,resistant
+GCA_048589705.1,PDT002676303.1,Salmonella enterica,,Nigeria,,SAMN45204670,PRJNA1156689,ciprofloxacin,intermediate
+GCA_048589705.1,PDT002676303.1,Salmonella enterica,,Nigeria,,SAMN45204670,PRJNA1156689,meropenem,susceptible
+GCA_048586925.1,PDT002674906.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204726,PRJNA1156689,ciprofloxacin,susceptible
+GCA_048586925.1,PDT002674906.1,Klebsiella pneumoniae,,Nigeria,,SAMN45204726,PRJNA1156689,meropenem,susceptible
+GCA_060271775.1,PDT003339993.1,Klebsiella pneumoniae,2022-04-01,Zambia,hospital,SAMN51434770,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271775.1,PDT003339993.1,Klebsiella pneumoniae,2022-04-01,Zambia,hospital,SAMN51434770,PRJNA1322038,meropenem,resistant
+GCA_060271955.1,PDT003340002.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434761,PRJNA1322038,ciprofloxacin,resistant
+GCA_060271955.1,PDT003340002.1,Klebsiella pneumoniae,2022-12-31,Nigeria,hospital,SAMN51434761,PRJNA1322038,meropenem,susceptible

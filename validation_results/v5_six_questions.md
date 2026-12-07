@@ -51,39 +51,43 @@ Provenance, as run:
 | Ciprofloxacin |    600 |   839 | **+239** |
 | Cefotaxime    |    600 |   678 |  **+78** |
 
-The union is **565 new genomes**, which matches the "565 new Kenyan/African
-genomes" reported. **The brief's 210 / 207 / 168 does not match +248 / +239 / +78.**
-The stored copies are [bactoai_retrained_artifacts/data/metadata_*.csv](../bactoai_retrained_artifacts/data/metadata_meropenem.csv)
+The union is **248 unique new genomes**: the +248 / +239 / +78 are accession×drug
+rows, and the meropenem set (248) is a superset of the ciprofloxacin (239) and
+cefotaxime (78) sets. The "565" figure is a row count, not a genome count. **The
+brief's 210 / 207 / 168 matches neither.** Stored copies:
+[bactoai_retrained_artifacts/data/metadata_*.csv](../bactoai_retrained_artifacts/data/metadata_meropenem.csv)
 (848 / 839 / 678 rows).
 
-**Label method:** NCBI Pathogen Detection AST phenotype (`r` / `s` / `i`), i.e.
-**database-inferred**, with no breakpoint standard, method or year recorded. The
-merge applies the project policy **`i` (intermediate) → resistant = 1**. The new
-rows have an empty species field. **This is a label-provenance weakness.**
+**Label method:** NCBI Pathogen Detection AST phenotype (`r` / `s` / `i`),
+**database-inferred**, with the project policy **`i` → resistant = 1`.** **The
+method/breakpoint is not recoverable:** the source BigQuery table's
+`AST_phenotypes` field contains only `phenotype` and `antibiotic` — no method,
+breakpoint standard or year exists in the source (schema checked 2026-12-07).
 
 **Accession list.** An accession list is the table of unique identifiers for each
 isolate: the NCBI Pathogen Detection accession (`target_acc`, e.g. `PDT000107935.2`)
 and the GenBank assembly accession (`asm_acc`, e.g. `GCA_016535115.2`), with the
 metadata attached. The full per-isolate table is
 **[new_batch_provenance_and_overlap.csv](new_batch_provenance_and_overlap.csv)** —
-565 rows, one per new (accession, drug) pair, with `target_acc`, `asm_acc`,
-phenotype, country, label source, label method, genome presence, SHA-256 and
-verdict.
+565 rows (248 unique genomes), one per new (accession, drug) pair, with
+`target_acc`, `asm_acc`, species, phenotype, country, collection date, BioSample,
+BioProject, label source, label method, genome presence, SHA-256 and verdict.
+
+**Recovered locally (2026-12-07).** The empty `target_acc` and species fields were
+filled by querying NCBI BigQuery for the 248 `asm_acc` values — all 248 were found,
+with `target_acc`, species, collection date, geo location, BioSample and BioProject
+([new_batch_ncbi_bigquery.csv](new_batch_ncbi_bigquery.csv)). The 248 genomes were
+then downloaded from NCBI Datasets v2 for the hash check.
 
 **Overlap with the audited 1,673** ([all_metadata_genome_manifest.csv](all_metadata_genome_manifest.csv)):
 
-- **By assembly accession (`asm_acc`): 0 of 565** new accessions appear in the
-  audited set. All 565 are **independent** of the audited data — candidates for a
-  held-out test set, not training data.
-- **By Pathogen Detection accession (`target_acc`): not checkable** — the new rows
-  have an **empty `target_acc`** (only `asm_acc` was carried through the merge).
-  That is itself a provenance gap to fix.
-- **By genome SHA-256: not yet checkable.** None of the 565 genomes are on the local
-  disk (they were downloaded in the Colab session only), so no hash comparison was
-  possible. **Action:** pull the 565 genomes and compute SHA-256 before using them.
+- **By `asm_acc`: 0 of 248.**
+- **By `target_acc`: 0 of 248.**
+- **By genome SHA-256: 0 of 248.** All 248 genomes were downloaded from NCBI
+  Datasets v2 and hashed; none matches an audited genome hash.
 - A separate small enrichment file (`data/enrichment_kenya/enrichment_metadata.csv`,
   7 unique accessions, 19 rows) also has **0** audited overlap; 2 of its accessions
-  appear in the 565.
+  appear in the 248.
 
 **Has this data been used to train or test a model?** **No — not in any deployed
 model.** The deployed v4 models were trained on the NCBI-only 600-row metadata
