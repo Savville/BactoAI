@@ -51,6 +51,8 @@ Provenance, as run:
 | Ciprofloxacin |    600 |   839 | **+239** |
 | Cefotaxime    |    600 |   678 |  **+78** |
 
+*New = accession×drug rows, not genomes. The unique genome count is 248.*
+
 The union is **248 unique new genomes**: the +248 / +239 / +78 are accession×drug
 rows, and the meropenem set (248) is a superset of the ciprofloxacin (239) and
 cefotaxime (78) sets. The "565" figure is a row count, not a genome count. **The
