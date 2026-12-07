@@ -72,9 +72,12 @@ verdict.
 
 **Overlap with the audited 1,673** ([all_metadata_genome_manifest.csv](all_metadata_genome_manifest.csv)):
 
-- **By accession: 0 of 565** new accessions appear in the audited set (neither
-  `asm_acc` nor `target_acc` matches). All 565 are **independent** of the audited
-  data — they are candidates for a held-out test set, not training data.
+- **By assembly accession (`asm_acc`): 0 of 565** new accessions appear in the
+  audited set. All 565 are **independent** of the audited data — candidates for a
+  held-out test set, not training data.
+- **By Pathogen Detection accession (`target_acc`): not checkable** — the new rows
+  have an **empty `target_acc`** (only `asm_acc` was carried through the merge).
+  That is itself a provenance gap to fix.
 - **By genome SHA-256: not yet checkable.** None of the 565 genomes are on the local
   disk (they were downloaded in the Colab session only), so no hash comparison was
   possible. **Action:** pull the 565 genomes and compute SHA-256 before using them.
