@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>v5_six_questions.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+
+
+
+
+
+
+
+
+
+
+<style>
+:root{
+  --ink:#1a1a1a; --muted:#6b7280; --rule:#e5e7eb; --head-bg:#f7f7f5;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:#ffffff; color:var(--ink);
+  font-family:"Inter","Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:16px; line-height:1.58; -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+.page-head{
+  max-width:820px; margin:0 auto; padding:26px 40px 0;
+  font-size:12.5px; color:var(--muted); letter-spacing:.01em;
+}
+.content-wrapper{ max-width:820px; margin:0 auto; padding:34px 40px 40px }
+h1{
+  font-family:Georgia,"Times New Roman","Source Serif Pro",serif;
+  font-size:38px; line-height:1.15; font-weight:600; letter-spacing:-.012em;
+  margin:6px 0 26px;
+}
+h2{ font-size:23px; line-height:1.24; font-weight:600; letter-spacing:-.012em; margin:42px 0 14px }
+h3{ font-size:18px; line-height:1.3; font-weight:600; margin:26px 0 10px }
+h4{ font-size:16px; font-weight:600; margin:20px 0 8px }
+p{ margin:0 0 15px }
+ul,ol{ margin:0 0 15px; padding-left:26px }
+li{ margin:5px 0 }
+li > ul, li > ol{ margin:5px 0 5px }
+a{ color:#111827; text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px }
+strong{ font-weight:650 }
+hr{ border:0; border-top:1px solid var(--rule); margin:34px 0 }
+table{
+  width:100%; border-collapse:collapse; margin:16px 0 22px;
+  font-size:14.5px; line-height:1.5;
+}
+th,td{ text-align:left; padding:9px 14px; border:1px solid var(--rule); vertical-align:top }
+thead th{ background:var(--head-bg); font-weight:600 }
+tbody tr + tr td{ border-top:1px solid var(--rule) }
+code{
+  font-family:"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+  font-size:.86em; background:#f5f5f4; border:1px solid var(--rule);
+  border-radius:4px; padding:1px 5px;
+}
+pre{
+  background:#f8f8f7; border:1px solid var(--rule); border-radius:6px;
+  padding:16px 18px; overflow-x:auto; font-size:14px; line-height:1.55; margin:0 0 16px;
+}
+pre code{ background:none; border:0; padding:0; font-size:inherit }
+blockquote{
+  margin:0 0 15px; padding:2px 0 2px 16px;
+  border-left:3px solid var(--rule); color:#374151;
+}
+.page-foot{
+  max-width:820px; margin:0 auto; padding:0 40px 36px;
+  font-size:12.5px; color:var(--muted); text-align:right;
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .page-head,.content-wrapper,.page-foot{padding-left:22px;padding-right:22px}
+  h1{font-size:32px} h2{font-size:22px}
+}
+</style>
+</head>
+<body>
+    <div class="page-head">BactoAI &middot; v5 Redesign Brief &mdash; Six Questions</div>
+<div class="content-wrapper">
+        <h1 id="v5-redesign-brief-%E2%80%94-answers-to-the-six-questions-(section-4)" tabindex="-1">v5 Redesign Brief — Answers to the Six Questions (Section 4)</h1>
+<p><strong>Date:</strong> 2026-12-07 (due 2026-12-02; late — see §7)
+<strong>Evidence convention:</strong> <code>file:line</code>, commit hash, or log line. Anything not
+verifiable from the repository is marked <strong>unknown</strong> and has an action.</p>
+<hr>
+<h2 id="q1.-which-model-version-and-test-set-produced-the-27-nov-figures-(~88%25%2C-vme-3%E2%80%934%25)%3F" tabindex="-1">Q1. Which model version and test set produced the 27 Nov figures (~88%, VME 3–4%)?</h2>
+<p><strong>Answer: not reproducible from the audited artifacts. The likely source is a
+pre-audit evaluation on a split that overlapped the training set.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Audited v4 AUC</td>
+<td>0.942 / 0.877 / 0.872</td>
+<td><a href="corrected_metrics.json">corrected_metrics.json</a></td>
+</tr>
+<tr>
+<td>Audited v4 VME</td>
+<td><strong>8.57% / 20.0% / 16.9%</strong></td>
+<td><a href="corrected_metrics.json">corrected_metrics.json</a></td>
+</tr>
+<tr>
+<td>&quot;about 88%&quot;</td>
+<td>≈ ciprofloxacin AUC <strong>0.877</strong>; the partner brief itself says &quot;AUC 0.94, 0.88 and 0.87&quot;</td>
+<td><a href="../deliverables/PARTNER_SESSION_BRIEF_2026-11-26.md#L11">PARTNER_SESSION_BRIEF_2026-11-26.md:11</a></td>
+</tr>
+<tr>
+<td>&quot;VME 3–4%&quot;</td>
+<td>≈ <strong>2.9%</strong> in the superseded meropenem audit (n=125, fn=2/69) and <strong>0.029</strong> in <code>q24_ci</code></td>
+<td><a href="threshold_audit_20260912_165224.json">threshold_audit_20260912_165224.json</a>, <a href="q24_ci_20261030_070713.json">q24_ci_20261030_070713.json</a></td>
+</tr>
+</tbody>
+</table>
+<p>Those two audits are <strong>withdrawn</strong>: their splits overlapped the training set
+(92/125 and 103/140 rows) and gave inflated AUCs of 0.987 and 0.956.
+<a href="regenerated_metrics_ci.json">regenerated_metrics_ci.json</a> formally supersedes
+them (&quot;must not be used&quot;).</p>
+<p><strong>Unknown:</strong> the exact model version and test set used on the call. No file in the
+repository contains &quot;88%&quot; as a claim or a 3–4% VME.</p>
+<hr>
+<h2 id="q2.-where-did-the-new-batch-come-from%2C-how-was-each-label-obtained%2C-and-does-it-overlap-the-audited-1%2C673%3F" tabindex="-1">Q2. Where did the new batch come from, how was each label obtained, and does it overlap the audited 1,673?</h2>
+<p><strong>Answer: it came from the NCBI pan-African enrichment (Step A), not BV-BRC. The
+counts in the brief do not match what the pipeline actually produced.</strong></p>
+<p>Provenance, as run:</p>
+<ul>
+<li><code>scripts/enrich_kenya_genomes.py --download --report --africa</code> queried NCBI
+BigQuery (<code>ncbi-pathogen-detect.pdbrowser.isolates</code>, <code>AST_phenotypes</code>) for
+pan-African AST records and downloaded the genomes.
+(<a href="../scripts/enrich_kenya_genomes.py#L67-L79">scripts/enrich_kenya_genomes.py:67-79</a>)</li>
+<li><strong>BV-BRC contributed 0 records</strong> — both the ciprofloxacin and meropenem queries
+failed (<code>[ERROR] taxon 562 offset 0: Expecting value...</code>), so the merge skipped
+them.</li>
+<li>Merge (notebook <code>cell-13</code>, <a href="../development_target/bactoai_kenya_retrain.ipynb">bactoai_kenya_retrain.ipynb</a>):</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Drug</th>
+<th style="text-align:right">Before</th>
+<th style="text-align:right">After</th>
+<th style="text-align:right">New</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Meropenem</td>
+<td style="text-align:right">600</td>
+<td style="text-align:right">848</td>
+<td style="text-align:right"><strong>+248</strong></td>
+</tr>
+<tr>
+<td>Ciprofloxacin</td>
+<td style="text-align:right">600</td>
+<td style="text-align:right">839</td>
+<td style="text-align:right"><strong>+239</strong></td>
+</tr>
+<tr>
+<td>Cefotaxime</td>
+<td style="text-align:right">600</td>
+<td style="text-align:right">678</td>
+<td style="text-align:right"><strong>+78</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>New = accession×drug rows, not genomes. The unique genome count is 248.</em></p>
+<p><strong>565 is AST records, not genomes.</strong> The BigQuery enrichment returned <strong>565 AST
+rows</strong> — one per (genome, antibiotic) test — because a genome tested for several
+drugs contributes several rows. Those 565 records map to <strong>248 unique physical
+genomes (assemblies)</strong>, which is what the merge staged (<code>Staged 248 new FASTA files into data/genomes/</code>). The meropenem set (248) is a superset of the ciprofloxacin
+(239) and cefotaxime (78) sets. <strong>The brief's 210 / 207 / 168 matches neither
+figure.</strong> Stored copies:
+<a href="../bactoai_retrained_artifacts/data/metadata_meropenem.csv">bactoai_retrained_artifacts/data/metadata_*.csv</a>
+(848 / 839 / 678 rows).</p>
+<p><strong>Label method:</strong> NCBI Pathogen Detection AST phenotype (<code>r</code> / <code>s</code> / <code>i</code>),
+<strong>database-inferred</strong>, with the project policy **<code>i</code> → resistant = 1<code>.** **The method/breakpoint is not recoverable:** the source BigQuery table's </code>AST_phenotypes<code>field contains only</code>phenotype<code>and</code>antibiotic` — no method,
+breakpoint standard or year exists in the source (schema checked 2026-12-07).</p>
+<p><strong>Accession list.</strong> An accession list is the table of unique identifiers for each
+isolate: the NCBI Pathogen Detection accession (<code>target_acc</code>, e.g. <code>PDT000107935.2</code>)
+and the GenBank assembly accession (<code>asm_acc</code>, e.g. <code>GCA_016535115.2</code>), with the
+metadata attached. The full per-isolate table is
+<strong><a href="new_batch_provenance_and_overlap.csv">new_batch_provenance_and_overlap.csv</a></strong> —
+565 rows (248 unique genomes), one per new (accession, drug) pair, with
+<code>target_acc</code>, <code>asm_acc</code>, species, phenotype, country, collection date, BioSample,
+BioProject, label source, label method, genome presence, SHA-256 and verdict.</p>
+<p><strong>Recovered locally (2026-12-07).</strong> The empty <code>target_acc</code> and species fields were
+filled by querying NCBI BigQuery for the 248 <code>asm_acc</code> values — all 248 were found,
+with <code>target_acc</code>, species, collection date, geo location, BioSample and BioProject
+(<a href="new_batch_ncbi_bigquery.csv">new_batch_ncbi_bigquery.csv</a>). The 248 genomes were
+then downloaded from NCBI Datasets v2 for the hash check.</p>
+<p><strong>Overlap with the audited 1,673</strong> (<a href="all_metadata_genome_manifest.csv">all_metadata_genome_manifest.csv</a>):</p>
+<ul>
+<li><strong>By <code>asm_acc</code>: 0 of 248.</strong></li>
+<li><strong>By <code>target_acc</code>: 0 of 248.</strong></li>
+<li><strong>By genome SHA-256: 0 of 248.</strong> All 248 genomes were downloaded from NCBI
+Datasets v2 and hashed; none matches an audited genome hash.</li>
+<li>A separate small enrichment file (<code>data/enrichment_kenya/enrichment_metadata.csv</code>,
+7 unique accessions, 19 rows) also has <strong>0</strong> audited overlap; 2 of its accessions
+appear in the 248.</li>
+</ul>
+<p><strong>Has this data been used to train or test a model?</strong> <strong>No — not in any deployed
+model.</strong> The deployed v4 models were trained on the NCBI-only 600-row metadata
+(433 usable after dropping genomes without a readable FASTA):
+<a href="label_provenance_audit.json">label_provenance_audit.json</a> and
+<code>data/models_v4/summary_*.json</code>. The enriched set was used only by the separate
+Colab retrain experiment (<code>bactoai_retrained_artifacts/</code>), whose models were <strong>never
+deployed</strong> and were scored on very small test sets (meropenem 26 R / 36 S,
+ciprofloxacin 47 / 13, cefotaxime 16 / 4). v5 has not trained yet.</p>
+<hr>
+<h2 id="q3.-where-does-the-website's-95%25-probability-interval-come-from%3F" tabindex="-1">Q3. Where does the website's 95% probability interval come from?</h2>
+<p><strong>Answer: it is the spread across the five ensemble seeds, presented as a 95%
+interval. It is not a real uncertainty range — the brief is right.</strong></p>
+<ul>
+<li>Backend: <code>lower_bound = max(0, mean_prob − 1.96 × std)</code>,
+<code>upper_bound = min(1, mean_prob + 1.96 × std)</code> where <code>std</code> is the standard
+deviation over the five seeds (<a href="../bactoai/models/prediction.py#L175-L176">bactoai/models/prediction.py:175-176</a>).</li>
+<li>Returned by the API and rendered as &quot;(95% interval X% to Y%)&quot;
+(<a href="../bactoai/src/lib/amr-summary.functions.ts#L80-L90">bactoai/src/lib/amr-summary.functions.ts:80-90</a>)
+and in the PDF (<a href="../bactoai/src/lib/results-report-pdf.ts#L88-L90">results-report-pdf.ts:88-90</a>).</li>
+<li>The same <code>std</code> also drives the <code>HIGH/MEDIUM/LOW</code> confidence label and the
+adaptive threshold, so the same flaw propagates to two other fields.</li>
+<li>With seeds agreeing to ~0.001–0.003, the interval is roughly ±0.006 — it
+measures seed agreement, not predictive uncertainty.</li>
+</ul>
+<p><strong>v5 must replace it</strong> with the calibrated probability and the <code>uncertain</code> state.</p>
+<hr>
+<h2 id="q4.-can-amrfinderplus-run-inside-the-render-service-within-its-memory-and-time-limits%3F" tabindex="-1">Q4. Can AMRFinderPlus run inside the Render service within its memory and time limits?</h2>
+<p><strong>Answer: no — not as the service is configured.</strong></p>
+<ul>
+<li><a href="../Dockerfile">Dockerfile</a> is <code>python:3.12-slim</code> + <code>pip install -r requirements-ml.txt</code>; <a href="../requirements-ml.txt">requirements-ml.txt</a> contains no
+AMRFinderPlus, BLAST or HMMER. The bioconda package needs <code>blast&gt;=2.9</code>,
+<code>hmmer&gt;=3.2</code>, <code>curl</code> and a <strong>~1–2 GB</strong> database.</li>
+<li>Render plans (web services and background workers):
+<ul>
+<li>Free — <strong>512 MB</strong> RAM</li>
+<li>$7/mo — 0.5 vCPU, <strong>512 MB</strong></li>
+<li>$25/mo — 1 vCPU, <strong>2 GB</strong></li>
+<li>$85/mo — 2 vCPU, <strong>4 GB</strong></li>
+<li>$135/mo — 2 vCPU, <strong>8 GB</strong></li>
+<li>larger tiers up to 96 GB.</li>
+</ul>
+</li>
+<li>Render's filesystem is <strong>ephemeral</strong>, so the database would have to be bundled
+into the image or re-fetched on every deploy.</li>
+<li><strong>Time per genome (measured, Colab, 2 cores, ~5 Mb genome):</strong> 40.5 s / 40.9 s /
+40.1 s with <code>--threads 2</code>; the batch uses <code>--threads 1</code> at ~50–60 s/genome.</li>
+<li><strong>Peak memory: not yet measured.</strong> See §6 for the measurement command.</li>
+</ul>
+<p><strong>Recommendation:</strong> run AMRFinderPlus offline (Colab / a throwaway VM) and ship
+the gene table to Render as data. Do not add it to the prediction service.</p>
+<hr>
+<h2 id="q5.-which-exact-xgboost%2C-lightgbm-and-scikit-learn-versions-trained-v4%2C-and-the-official-repository%3F" tabindex="-1">Q5. Which exact XGBoost, LightGBM and scikit-learn versions trained v4, and the official repository?</h2>
+<table>
+<thead>
+<tr>
+<th>Package</th>
+<th>Training pin</th>
+<th>Runtime at freeze</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scikit-learn</td>
+<td><strong>1.7.2</strong></td>
+<td>1.8.0</td>
+</tr>
+<tr>
+<td>xgboost</td>
+<td><strong>3.2.0</strong></td>
+<td>3.2.0</td>
+</tr>
+<tr>
+<td>lightgbm</td>
+<td><strong>&gt;=4.0.0 (unpinned)</strong></td>
+<td>4.7.0</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Pins: <a href="../requirements-ml.txt">requirements-ml.txt</a>.</li>
+<li>Runtime and serialized-estimator evidence:
+<a href="live_predict_consistency_check.json">live_predict_consistency_check.json</a>
+records scikit-learn <strong>1.7.2</strong> from the serialized estimator metadata, and
+flags xgboost as <strong>not confirmed</strong> (loading emits a compatibility warning).</li>
+<li><strong>So: scikit-learn 1.7.2 and xgboost 3.2.0 are supported; the lightgbm training
+version is unknown</strong> because it is unpinned. Full analysis in
+<a href="v4_freeze_report.md">v4_freeze_report.md</a>.</li>
+<li><strong>Official repository:</strong> <code>https://github.com/bactoai-eng/BACTOAI</code>
+(the <code>bactoai-eng</code> org remote). <code>v4-frozen</code> is pushed there; <code>main</code> is at
+<code>5080f56</code>.</li>
+</ul>
+<hr>
+<h2 id="q6.-is-there-any-path-where-genomes-or-results-are-sent-to-a-language-model-or-other-third-party-service%3F" tabindex="-1">Q6. Is there any path where genomes or results are sent to a language model or other third-party service?</h2>
+<p><strong>Answer: no language-model path. One third-party service (Supabase) receives
+results and metadata only — never raw sequence.</strong></p>
+<ul>
+<li>A repository-wide search over <code>.py</code>, <code>.ts</code>, <code>.tsx</code>, <code>.js</code> and <code>.md</code> finds <strong>no</strong>
+OpenAI / Anthropic / Gemini / LLM references. The only hit is a comment: &quot;No
+language model is involved&quot;
+(<a href="../bactoai/src/lib/amr-summary.functions.ts#L7">bactoai/src/lib/amr-summary.functions.ts:7</a>).</li>
+<li>Flow: browser → self-hosted Flask API on Render
+(<a href="../bactoai/routes/api.py">bactoai/routes/api.py</a>) → Supabase
+<code>genome_analyses</code> for saved history. The insert stores <code>file_name</code>,
+<code>file_size_bytes</code>, <code>sequence_stats</code> and the summary JSON — <strong>no sequence</strong>
+(<a href="../bactoai/src/lib/amr-summary.functions.ts#L228-L246">amr-summary.functions.ts:228-246</a>).</li>
+<li>Backend logging records sample id and filename, not sequence.</li>
+<li><strong>Residual:</strong> Supabase is a third party holding predictions and metadata. That
+is acceptable under the brief but should be declared in the model card.</li>
+</ul>
+<hr>
+<h2 id="6.-amrfinderplus-memory-and-timing-(requested-separately)" tabindex="-1">6. AMRFinderPlus memory and timing (requested separately)</h2>
+<h3 id="what-we-know" tabindex="-1">What we know</h3>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Render free-tier RAM</td>
+<td><strong>512 MB</strong></td>
+<td>Render pricing</td>
+</tr>
+<tr>
+<td>Render $7 tier</td>
+<td>512 MB / 0.5 vCPU</td>
+<td>Render pricing</td>
+</tr>
+<tr>
+<td>Render $25 tier</td>
+<td>2 GB / 1 vCPU</td>
+<td>Render pricing</td>
+</tr>
+<tr>
+<td>Render $85 tier</td>
+<td>4 GB / 2 vCPU</td>
+<td>Render pricing</td>
+</tr>
+<tr>
+<td>AMRFinderPlus wall time per ~5 Mb genome</td>
+<td><strong>40 s</strong> (<code>--threads 2</code>, 2 cores); 50–60 s (<code>--threads 1</code>)</td>
+<td>Colab smoke test, 3 genomes</td>
+</tr>
+<tr>
+<td>AMRFinderPlus peak RAM</td>
+<td><strong>not measured</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Database size</td>
+<td>~1–2 GB on disk</td>
+<td>bioconda recipe</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-to-get-the-exact-peak-ram-number-(2-minutes)" tabindex="-1">How to get the exact peak-RAM number (2 minutes)</h3>
+<p>In the Colab session, on one genome:</p>
+<pre class='hljs'><code><div>! /usr/bin/time -v amrfinder --plus -n data/genomes/GCA_000401195.1.fna \
+    -O Klebsiella_pneumoniae --name <span class="hljs-built_in">test</span> -o /tmp/mem_test.tsv \
+    2&gt;&amp;1 | grep -E <span class="hljs-string">&quot;Maximum resident set size|Elapsed \(wall&quot;</span>
+</div></code></pre>
+<p><code>Maximum resident set size (kbytes)</code> is the peak RAM. Divide by 1,048,576 for GB.
+Run it with and without <code>--plus</code>.</p>
+<h3 id="assessment" tabindex="-1">Assessment</h3>
+<ul>
+<li>The database is the dominant memory cost and is loaded per process. With one
+process at a time, expect roughly <strong>1–2 GB peak RSS</strong> — above the free tier's
+512 MB, and above the $7 tier.</li>
+<li>The current batch already runs <strong>2 concurrent processes</strong>, i.e. 2 × peak RSS.
+On a 512 MB or 2 GB instance that will swap or OOM.</li>
+</ul>
+<h3 id="options" tabindex="-1">Options</h3>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keep AMRFinderPlus off Render; run offline and ship the gene table</td>
+<td><strong>Recommended.</strong> Cheapest, no architecture change, matches the brief.</td>
+</tr>
+<tr>
+<td>Render 2 GB instance ($25/mo), one worker, no <code>--plus</code></td>
+<td>Borderline; measure first.</td>
+</tr>
+<tr>
+<td>Render 4–8 GB instance ($85–135/mo), one worker</td>
+<td>Comfortable for one worker; 2 workers only on 8 GB.</td>
+</tr>
+<tr>
+<td>Render background worker (always-on, monthly)</td>
+<td>Only worth it if runs are frequent; for a one-off batch it is the wrong tool.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bottom line:</strong> the decision hinges on the measured peak RSS. Run the one command
+above and the choice is arithmetic: <code>peak RSS × workers &lt; plan RAM</code> with headroom.</p>
+<hr>
+<h2 id="7.-late-delivery" tabindex="-1">7. Late delivery</h2>
+<p>These answers were due <strong>Wed 2 Dec</strong> and are delivered <strong>7 Dec</strong>. Reason: the
+repository evidence for Q1/Q2 was incomplete and the AMRFinderPlus runtime work
+(§6) was still in progress. <strong>Action:</strong> the caller should supply the 27 Nov source
+for Q1; everything else is closed from the repository.</p>
+
+    </div>
+<div class="page-foot">Page 1 of 1 &middot; 2026-12-07</div>
+</body>
+</html>
