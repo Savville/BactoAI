@@ -158,15 +158,37 @@ def get_user_api_keys(user_id):
 # Submission Operations
 # =====================================================================
 
+def _redact_filename(filename, genome_size=None):
+    """Reduce an uploaded filename to a non-identifying stored value.
+
+    The original name is not stored. What is kept is a SHA-256 of the name and
+    size, plus the file extension, so the history view can still show something
+    recognisable without retaining the user's filename. Falls back to a hash of
+    the name alone when the size is unknown.
+    """
+    import hashlib
+    import os
+
+    base = os.path.basename(filename or "")
+    stem, ext = os.path.splitext(base)
+    material = f"{stem}|{genome_size if genome_size is not None else ''}"
+    digest = hashlib.sha256(material.encode("utf-8")).hexdigest()[:16]
+    return f"{digest}{ext.lower()}"
+
+
 def save_submission(user_id, sample_id, filename, genome_size, results, notes=None):
-    """Save a prediction submission. Returns the submission ID."""
+    """Save a prediction submission. Returns the submission ID.
+
+    ``filename`` is the uploaded file's name and is stored redacted (see
+    ``_redact_filename``); the original name is never persisted.
+    """
     sb = get_supabase()
     result_map = {r["antibiotic"].lower(): r for r in results}
 
     data = {
         "user_id": user_id,
         "sample_id": sample_id,
-        "filename": filename,
+        "filename": _redact_filename(filename, genome_size),
         "genome_size": genome_size,
         "meropenem_label": result_map.get("meropenem", {}).get("label"),
         "meropenem_prob": result_map.get("meropenem", {}).get("probability"),

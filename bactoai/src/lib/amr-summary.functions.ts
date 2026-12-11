@@ -63,6 +63,15 @@ type BackendResult = {
 const isNum = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const pct = (v: number) => Math.round(Math.max(0, Math.min(1, v)) * 100);
 
+/** Non-identifying digest of a filename, used instead of storing the name. */
+async function sha256Hex(input: string): Promise<string> {
+  const bytes = new TextEncoder().encode(input);
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  return Array.from(new Uint8Array(digest))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("");
+}
+
 /** Convert Flask /api/v1/predict results into the summary the UI renders. */
 function buildSummary(results: BackendResult[], stats: z.infer<typeof Meta>["stats"]): AmrSummary {
   const drug_risks: AmrSummary["drug_risks"] = [];
@@ -224,6 +233,12 @@ export const generateAmrSummary = createServerFn({ method: "POST" })
 
     let id = "";
     if (context && (context as any).supabase && (context as any).userId) {
+      // Never store the uploaded filename: keep only a non-identifying digest
+      // and the file size, so the history view still shows something useful.
+      const ext = file.name.includes(".")
+        ? file.name.slice(file.name.lastIndexOf(".")).toLowerCase()
+        : "";
+      const digest = await sha256Hex(`${file.name}|${file.size}`).catch(() => "");
       const { data: row, error } = await (context as any).supabase
         .from("genome_analyses")
         .insert({
@@ -234,7 +249,7 @@ export const generateAmrSummary = createServerFn({ method: "POST" })
           collection_date: meta.collectionDate,
           location: meta.location,
           clinical_notes: meta.clinicalNotes,
-          file_name: file.name,
+          file_name: digest ? `${digest.slice(0, 16)}${ext}` : ext,
           file_size_bytes: file.size,
           sequence_stats: meta.stats,
           overall_risk: summary.overall_risk,

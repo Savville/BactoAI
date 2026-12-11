@@ -120,8 +120,7 @@ def predict():
         # Save and validate the uploaded file
         temp_path = save_uploaded_file(uploaded_file)
         current_app.logger.info(
-            f"Upload received: filename={uploaded_file.filename}, "
-            f"content_length={request.content_length}, "
+            f"Upload received: content_length={request.content_length}, "
             f"saved_size={os.path.getsize(temp_path)}"
         )
         validate_genome_file(temp_path, uploaded_file.filename)
@@ -130,10 +129,12 @@ def predict():
         genome_size = os.path.getsize(temp_path)
         results = predict_genome(temp_path)
 
-        # Save to database
+        # Save to database. The uploaded filename is never persisted:
+        # save_submission stores a redacted hash and the audit log keeps only
+        # the sample id.
         submission_id = save_submission(
             user_id=session["user_id"],
-            sample_id=sample_id or uploaded_file.filename,
+            sample_id=sample_id,
             filename=uploaded_file.filename,
             genome_size=genome_size,
             results=results,
@@ -142,13 +143,12 @@ def predict():
 
         log_action(
             session["user_id"], "predict",
-            f"Sample: {sample_id}, File: {uploaded_file.filename}",
+            f"Sample: {sample_id}, File size: {genome_size} bytes",
             ip_address=request.remote_addr,
         )
 
         return jsonify({
             "submission_id": submission_id,
-            "filename": uploaded_file.filename,
             "results": results,
         })
 
