@@ -152,19 +152,25 @@ the gene table to Render as data. Do not add it to the prediction service.
 
 ## Q5. Which exact XGBoost, LightGBM and scikit-learn versions trained v4, and the official repository?
 
-| Package      | Training pin                 | Runtime at freeze |
-| ------------ | ---------------------------- | ----------------- |
-| scikit-learn | **1.7.2**              | 1.8.0             |
-| xgboost      | **3.2.0**              | 3.2.0             |
-| lightgbm     | **>=4.0.0 (unpinned)** | 4.7.0             |
+| Package      | Training pin                 | Training version used | Runtime at freeze |
+| ------------ | ---------------------------- | --------------------- | ----------------- |
+| scikit-learn | **1.7.2**              | **1.7.2** (from the serialized estimator) | 1.8.0 |
+| xgboost      | **3.2.0**              | **3.2.0**             | 3.2.0             |
+| lightgbm     | **>=4.0.0 (unpinned)** | **4.6.0–4.7.0** (unpinned; see below) | 4.7.0 |
 
 - Pins: [requirements-ml.txt](../requirements-ml.txt).
 - Runtime and serialized-estimator evidence:
   [live_predict_consistency_check.json](live_predict_consistency_check.json)
   records scikit-learn **1.7.2** from the serialized estimator metadata, and
   flags xgboost as **not confirmed** (loading emits a compatibility warning).
+- **LightGBM is not recoverable from the model files.** The pickled booster
+  carries no version field (`booster_` is `None`; the raw bytes hold only the
+  tree-format `version=v4`). The pin has been `>=4.0.0` since Aug 2026 and v4 was
+  trained **2026-07-23**, after 4.7.0 (2026-07-18) and 4.6.0 (2025-02-15) — so the
+  training version is **4.6.0 or 4.7.0, unpinned**. **Accepted as
+  "4.6.0–4.7.0, unpinned"**; pin it and retrain to make it exact.
 - **So: scikit-learn 1.7.2 and xgboost 3.2.0 are supported; the lightgbm training
-  version is unknown** because it is unpinned. Full analysis in
+  version is 4.6.0–4.7.0, unpinned.** Full analysis in
   [v4_freeze_report.md](v4_freeze_report.md).
 - **Official repository:** `https://github.com/bactoai-eng/BACTOAI`
   (the `bactoai-eng` org remote). `v4-frozen` is pushed there; `main` is at

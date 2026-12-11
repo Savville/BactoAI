@@ -51,22 +51,27 @@ Both manifests are committed:
 
 ## 3. Package versions
 
-| Package | Training pin (`requirements-ml.txt`) | Runtime (this freeze) |
-|---|---|---|
-| scikit-learn | 1.7.2 | **1.8.0** |
-| xgboost | 3.2.0 | 3.2.0 |
-| lightgbm | **>=4.0.0 (unpinned)** | 4.7.0 |
-| numpy | 2.4.2 | 2.4.2 |
-| joblib | 1.5.3 | 1.5.3 |
-| pandas | 2.3.3 | 2.3.3 |
-| scipy | 1.17.1 | 1.17.1 |
-| biopython | 1.86 | 1.86 |
+| Package | Training pin (`requirements-ml.txt`) | Training version used | Runtime (this freeze) |
+|---|---|---|---|
+| scikit-learn | 1.7.2 | **1.7.2** (from the serialized estimator) | **1.8.0** |
+| xgboost | 3.2.0 | **3.2.0** | 3.2.0 |
+| lightgbm | **>=4.0.0 (unpinned)** | **4.6.0–4.7.0, unpinned** | 4.7.0 |
+| numpy | 2.4.2 | 2.4.2 | 2.4.2 |
+| joblib | 1.5.3 | 1.5.3 | 1.5.3 |
+| pandas | 2.3.3 | 2.3.3 | 2.3.3 |
+| scipy | 1.17.1 | 1.17.1 | 1.17.1 |
+| biopython | 1.86 | 1.86 | 1.86 |
 
 **Finding:** the saved estimators unpickle from scikit-learn 1.7.2 while the
 runtime is 1.8.0. Every load emits `InconsistentVersionWarning`. Predictions are
 unaffected at the recorded tolerance (below), but the mismatch should be closed by
-pinning the runtime to 1.7.2 or retraining under 1.8.0. `lightgbm` is unpinned in
-`requirements-ml.txt`, so the training version is not fully determined.
+pinning the runtime to 1.7.2 or retraining under 1.8.0.
+
+**LightGBM:** the pickled booster carries no version field (`booster_` is `None`;
+the raw bytes hold only the tree-format `version=v4`), so the exact version is not
+recoverable from the model files. The pin has been `>=4.0.0` since Aug 2026 and v4
+was trained 2026-07-23, after 4.7.0 (2026-07-18) and 4.6.0 (2025-02-15). **Recorded
+as 4.6.0–4.7.0, unpinned.** Pin it and retrain to make it exact.
 
 ## 4. Reproduction results
 

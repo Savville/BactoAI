@@ -16,7 +16,8 @@
     },
     "training_version_evidence": {
       "scikit_learn": "1.7.2 recorded in the serialized estimator metadata",
-      "xgboost": "Not confirmed; loading emits a serialized-model compatibility warning"
+      "xgboost": "Not confirmed; loading emits a serialized-model compatibility warning",
+      "lightgbm": "Not recoverable from the model files (the pickled booster carries no version field). Pin is >=4.0.0; v4 was trained 2026-07-23, after 4.7.0 (2026-07-18) and 4.6.0 (2025-02-15). Recorded as 4.6.0-4.7.0, unpinned."
     }
   },
   "per_drug": {
